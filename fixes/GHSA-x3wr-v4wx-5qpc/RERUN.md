@@ -11,7 +11,7 @@
 Needs git and docker.
 
 ```
-git clone --filter=blob:none --no-checkout https://github.com/brbaiapp/bug-patcher-test-fixes.git bp-fix && cd bp-fix && git sparse-checkout set fixes/GHSA-x3wr-v4wx-5qpc && git checkout HEAD
+git clone --filter=blob:none --no-checkout https://github.com/aibugpatch/fixes.git bp-fix && cd bp-fix && git sparse-checkout set fixes/GHSA-x3wr-v4wx-5qpc && git checkout HEAD
 cd fixes/GHSA-x3wr-v4wx-5qpc && sh rerun.sh
 ```
 
