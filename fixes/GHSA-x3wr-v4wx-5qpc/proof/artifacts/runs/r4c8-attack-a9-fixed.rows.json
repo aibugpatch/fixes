@@ -1,0 +1,1 @@
+[{"id":"bp_attack_c8_1 prototype pollution invariant::never writes attacker keys onto Object.prototype or its members","outcome":"pass","seconds":0.001}]

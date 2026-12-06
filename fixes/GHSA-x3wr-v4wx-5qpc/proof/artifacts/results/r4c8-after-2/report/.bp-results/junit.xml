@@ -1,0 +1,13 @@
+<testsuite name="Mocha Tests" tests="11" failures="0" errors="0" skipped="0" timestamp="Wed, 02 Dec 2026 19:04:21 GMT" time="0.011">
+<testcase classname="expand-hash bp_attack_v_1" name="does not pollute via __proto__ as a middle segment in a nested object key" time="0"/>
+<testcase classname="expand-hash bp_attack_v_2" name="does not pollute via constructor.prototype key inside an array item" time="0"/>
+<testcase classname="expand-hash bp_attack_v_3" name="does not write onto inherited built-ins reached via inherited-property segments" time="0"/>
+<testcase classname="expand-hash" name="poc_ghsa_x3wr_v4wx_5qpc" time="0"/>
+<testcase classname="expand-hash prototype pollution" name="poc_ghsa_x3wr_v4wx_5qpc_2" time="0.001"/>
+<testcase classname="expand-hash" name="expand simple hash" time="0.001"/>
+<testcase classname="expand-hash" name="expand multiple props with the same keys" time="0"/>
+<testcase classname="expand-hash" name="expand to deeply nested object" time="0"/>
+<testcase classname="expand-hash" name="should expand nested keys into objects" time="0"/>
+<testcase classname="expand-hash" name="should expand keys on object values into objects" time="0"/>
+<testcase classname="expand-hash" name="should expand keys in arrays into objects" time="0"/>
+</testsuite>

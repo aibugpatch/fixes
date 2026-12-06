@@ -1,0 +1,63 @@
+{
+ "schema": "bp-recipe-1",
+ "kind": "npm",
+ "repo": "doowb/expand-hash",
+ "ref_range": {
+  "from": "1.0.1"
+ },
+ "image": {
+  "toolbox": "node@1"
+ },
+ "install": [
+  "npm install",
+  "true"
+ ],
+ "build": [
+  "true"
+ ],
+ "test": {
+  "all": "mkdir -p .bp-results && npx mocha --reporter xunit --reporter-options output=.bp-results/junit.xml",
+  "single": "mkdir -p .bp-results && npx mocha --reporter xunit --reporter-options output=.bp-results/junit.xml --grep {tests}",
+  "report": {
+   "format": "junit",
+   "paths": [
+    ".bp-results/junit.xml"
+   ]
+  }
+ },
+ "env": {
+  "CI": "true",
+  "npm_config_audit": "false",
+  "npm_config_fund": "false",
+  "npm_config_update_notifier": "false",
+  "npm_config_cache": "/work/.bp-cache/npm",
+  "YARN_CACHE_FOLDER": "/work/.bp-cache/yarn",
+  "npm_config_store_dir": "/work/.bp-cache/pnpm-store",
+  "NODE_ENV": "test"
+ },
+ "limits": {
+  "cpus": 2,
+  "mem_mb": 4096,
+  "pids": 2048,
+  "scratch_mb": 8192,
+  "setup_minutes": 30,
+  "suite_minutes": 30
+ },
+ "provenance": {
+  "rung": "slot-default",
+  "hosts": [
+   "nodejs.org",
+   "registry.npmjs.org",
+   "registry.yarnpkg.com"
+  ],
+  "accepted_on": [
+   "amd64"
+  ],
+  "accepted": {
+   "offline_rerun": true,
+   "tests_found": 6,
+   "runs_agree": true,
+   "flaky": []
+  }
+ }
+}

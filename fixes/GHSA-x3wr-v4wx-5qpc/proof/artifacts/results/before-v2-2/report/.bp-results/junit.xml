@@ -1,0 +1,12 @@
+<testsuite name="Mocha Tests" tests="1" failures="1" errors="1" skipped="0" timestamp="Wed, 02 Dec 2026 18:29:53 GMT" time="0.009">
+<testcase classname="expand-hash bp_attack_v_2" name="does not pollute via constructor.prototype key inside an array item" time="0.002"><failure>Object.prototype must not be polluted
+
+&#x27;v2&#x27; !== undefined
+
+AssertionError [ERR_ASSERTION]: Object.prototype must not be polluted
+
+&#x27;v2&#x27; !== undefined
+
+    at Context.&#x3C;anonymous&#x3E; (test/bp_attack_v_2.test.js:13:12)
+    at process.processImmediate (node:internal/timers:574:21)</failure></testcase>
+</testsuite>

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "kind": "bp-box-arrival-seal",
+ "job": "live-npm-dc596378",
+ "step": "before-p1-2",
+ "result_path": "out/before-p1-2/result.json",
+ "result_sha256": "e0de93a1fc93228d091e8044b0690d852c1ede856d5951fe9911bafc13ef0263",
+ "hash_prev": "ccfdce520a54415aaf0ca9b301d58f5cec31d2e0aa122e9d965b847b03ccd07c",
+ "box_host_key_sha256": "SHA256:g/q0j8MZ20W7ecr9zCNPXZ0ln4k8ZyjInSE7zcTbmPs",
+ "signed_by": "small-server",
+ "signed_at": "2026-12-02T18:25:45.573Z",
+ "alg": "ed25519",
+ "key_fingerprint": "53597026ecb8b71e22ad70ea6b5085a4779cb5085301cc9a51c655e15ac1e0df",
+ "sig_b64": "FDWfotXes1KGcI5+ZZENA/qGoGsPuNaJgM8XTSvu+bEZahp/60kcEfvChZsDtNyZQa4fSZ99ON98Z/prWBcDDw=="
+}

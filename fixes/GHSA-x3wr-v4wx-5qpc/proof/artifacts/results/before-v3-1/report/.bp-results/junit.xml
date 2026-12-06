@@ -1,0 +1,12 @@
+<testsuite name="Mocha Tests" tests="1" failures="1" errors="1" skipped="0" timestamp="Wed, 02 Dec 2026 18:30:43 GMT" time="0.008">
+<testcase classname="expand-hash bp_attack_v_3" name="does not write onto inherited built-ins reached via inherited-property segments" time="0.002"><failure>must not write a property on the shared built-in hasOwnProperty
+
+&#x27;v3&#x27; !== undefined
+
+AssertionError [ERR_ASSERTION]: must not write a property on the shared built-in hasOwnProperty
+
+&#x27;v3&#x27; !== undefined
+
+    at Context.&#x3C;anonymous&#x3E; (test/bp_attack_v_3.test.js:14:12)
+    at process.processImmediate (node:internal/timers:574:21)</failure></testcase>
+</testsuite>

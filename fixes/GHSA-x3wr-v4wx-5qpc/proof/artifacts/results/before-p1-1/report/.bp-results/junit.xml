@@ -1,0 +1,12 @@
+<testsuite name="Mocha Tests" tests="1" failures="1" errors="1" skipped="0" timestamp="Wed, 02 Dec 2026 18:25:16 GMT" time="0.009">
+<testcase classname="expand-hash" name="poc_ghsa_x3wr_v4wx_5qpc" time="0.002"><failure>__proto__.polluted should not set Object.prototype.polluted
+
+1 !== undefined
+
+AssertionError [ERR_ASSERTION]: __proto__.polluted should not set Object.prototype.polluted
+
+1 !== undefined
+
+    at Context.&#x3C;anonymous&#x3E; (test/poc_ghsa_x3wr_v4wx_5qpc.test.js:12:12)
+    at process.processImmediate (node:internal/timers:574:21)</failure></testcase>
+</testsuite>

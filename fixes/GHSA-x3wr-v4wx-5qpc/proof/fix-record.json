@@ -1,0 +1,2468 @@
+{
+ "schema": "bp-2",
+ "record_id": "GHSA-x3wr-v4wx-5qpc",
+ "title": "expand-hash: Prototype Pollution",
+ "kind": "npm",
+ "ecosystem": "npm",
+ "family": "security",
+ "ids": [
+  "GHSA-x3wr-v4wx-5qpc",
+  "CVE-2021-25948"
+ ],
+ "found_by": "feed",
+ "job_kind": "no_upstream_fix",
+ "unfixed_case": "U1",
+ "tier": "T2",
+ "verdict": "fix_verified",
+ "proof_rule": "no-maker-fix",
+ "proof_kind": "project-test",
+ "arch": "amd64",
+ "source": {
+  "urls": [
+   "https://nvd.nist.gov/vuln/detail/CVE-2021-25948",
+   "https://github.com/doowb/expand-hash",
+   "https://github.com/doowb/expand-hash/blob/556913f6c2f05848110b5b8261cfc78e5ce3dc77/index.js#L19",
+   "https://www.whitesourcesoftware.com/vulnerability-database/CVE-2021-25948"
+  ],
+  "feeds": [
+   "feeds"
+  ],
+  "cwe": [
+   "CWE-915",
+   "CWE-1321"
+  ],
+  "cvss": 9.8,
+  "cvss_source": "feeds",
+  "epss": null,
+  "kev": false,
+  "published_at": "2021-06-21T17:14:01.000Z",
+  "first_seen_at": "2021-06-21T17:14:01.000Z",
+  "base": {
+   "ref": "1.0.1",
+   "sha": "556913f6c2f05848110b5b8261cfc78e5ce3dc77",
+   "why": "the advisory's last affected version 1.0.1: no affected file could be named from the advisory, so newer code could not be checked for it"
+  },
+  "pages": [
+   {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-25948",
+    "status": "read",
+    "why": null,
+    "chars": 208,
+    "sha256": "b2baf7c6b19957b9a73eed2a47c1883c9dc0c825ca7b03ed6e84393708ac4bee"
+   },
+   {
+    "url": "https://github.com/doowb/expand-hash",
+    "status": "not_read",
+    "why": "the repository's front page, not a page about the bug",
+    "chars": 0,
+    "sha256": null
+   },
+   {
+    "url": "https://github.com/doowb/expand-hash/blob/556913f6c2f05848110b5b8261cfc78e5ce3dc77/index.js#L19",
+    "status": "not_read",
+    "why": "a GitHub page that is not an issue, advisory, commit or pull request",
+    "chars": 0,
+    "sha256": null
+   },
+   {
+    "url": "https://www.whitesourcesoftware.com/vulnerability-database/CVE-2021-25948",
+    "status": "not_read",
+    "why": "host www.whitesourcesoftware.com is not one the feed sources call nor a GitHub / GitLab issue, advisory or commit page (other hosts: follow-up 27)",
+    "chars": 0,
+    "sha256": null
+   }
+  ]
+ },
+ "target": {
+  "package": "expand-hash",
+  "package_key": "expand-hash",
+  "purl": null,
+  "repo": "doowb/expand-hash",
+  "license": "unknown",
+  "release": null,
+  "vulnerable_ref": "1.0.1",
+  "affected_ranges": [
+   "<=1.0.1"
+  ],
+  "maker_fix_ref": null,
+  "maker_fixed_version": null,
+  "maker_tests": [],
+  "ai_contribution_policy": "unknown",
+  "policy_source": null
+ },
+ "recipe_ref": {
+  "path": "recipe.json",
+  "sha256": "d146a9aaf3a013fc656914bea5c449d53fdb89229f10afbd2eb7f1b2ae20b18b",
+  "rung": "slot-default"
+ },
+ "env": {
+  "toolbox": "node@1",
+  "image_digest": "sha256:0c764fe428aca538839dc57af63ee3c1bcf58b25854d700805212478caf90803",
+  "runtime": "runsc",
+  "runner": "server-grade",
+  "network": "none",
+  "limits": {
+   "cpus": 2,
+   "mem_mb": 4096,
+   "pids": 2048,
+   "scratch_mb": 8192,
+   "setup_minutes": 30,
+   "suite_minutes": 30
+  }
+ },
+ "flaky": [],
+ "proofs": [
+  {
+   "id": "p1",
+   "kind": "project-test",
+   "path": "proofs/p1/poc_ghsa_x3wr_v4wx_5qpc.test.js",
+   "sha256": "1861a97fa87fbc54af0bc2f72afdfb91491e88beb8fe52ad80e7c04d162e7971",
+   "test_ids": [
+    "expand-hash::poc_ghsa_x3wr_v4wx_5qpc"
+   ],
+   "author": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "held_back": false,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "p2",
+   "kind": "project-test",
+   "path": "proofs/p2/poc_ghsa_x3wr_v4wx_5qpc_2.test.js",
+   "sha256": "4f3845d8c1321aab926509372d76a0505d79f351f1cd29ffdb1a9ef50e54f223",
+   "test_ids": [
+    "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2"
+   ],
+   "author": "claude-opus-5-5",
+   "maker": "anthropic",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v1",
+   "kind": "project-test",
+   "path": "proofs/v1/bp_attack_v_1.test.js",
+   "sha256": "fc1f8ae9a95ccb7f624d92a163956257fc8fa663dd3a8819607aa4c3eef2d035",
+   "test_ids": [
+    "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key"
+   ],
+   "author": "kimi-k3",
+   "maker": "moonshot",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v2",
+   "kind": "project-test",
+   "path": "proofs/v2/bp_attack_v_2.test.js",
+   "sha256": "cecbf6b922239772eafc847d26b593121cf59afb7ac640410db39bd6c905f583",
+   "test_ids": [
+    "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item"
+   ],
+   "author": "kimi-k3",
+   "maker": "moonshot",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v3",
+   "kind": "project-test",
+   "path": "proofs/v3/bp_attack_v_3.test.js",
+   "sha256": "22eaa68c28af43dc024e8a01a0e157d43a0055cf30c6e487810c9b978bcf1e8f",
+   "test_ids": [
+    "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments"
+   ],
+   "author": "kimi-k3",
+   "maker": "moonshot",
+   "held_back": true,
+   "touches_test_files_only": true
+  }
+ ],
+ "results": [
+  {
+   "name": "accept-1",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/accept-1.rows.json",
+    "sha256": "7fe25d00fcce5c084fe79de7d72c3deda6da596453b20499d530411c11b975bb"
+   }
+  },
+  {
+   "name": "accept-2",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/accept-2.rows.json",
+    "sha256": "0bac90405705f1cbba4e6607153c3d0c28223a875cdcd89cbf72549e3b45bd4f"
+   }
+  },
+  {
+   "name": "before-p1-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-1.rows.json",
+    "sha256": "4f52450fe622b7e7a642163177faccbe76e30529e37589d57def0ab40e17b5cd"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p1-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-2.rows.json",
+    "sha256": "4f52450fe622b7e7a642163177faccbe76e30529e37589d57def0ab40e17b5cd"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p1-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-3.rows.json",
+    "sha256": "4f52450fe622b7e7a642163177faccbe76e30529e37589d57def0ab40e17b5cd"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p2-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-1.rows.json",
+    "sha256": "2443775120aaaba6cdfad21c56e0e52af0fa5bc65fd259d6ceae76dda2288ab8"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-p2-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-2.rows.json",
+    "sha256": "2443775120aaaba6cdfad21c56e0e52af0fa5bc65fd259d6ceae76dda2288ab8"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-p2-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-3.rows.json",
+    "sha256": "2443775120aaaba6cdfad21c56e0e52af0fa5bc65fd259d6ceae76dda2288ab8"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-v1-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-1.rows.json",
+    "sha256": "be2b3b806f939e40673dbcfd87173f6da0af7c2abcad98df81429eb33059b487"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v1-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-2.rows.json",
+    "sha256": "be2b3b806f939e40673dbcfd87173f6da0af7c2abcad98df81429eb33059b487"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v1-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-3.rows.json",
+    "sha256": "be2b3b806f939e40673dbcfd87173f6da0af7c2abcad98df81429eb33059b487"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v2-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-1.rows.json",
+    "sha256": "b369aca7eee944571a6551f375c8a38b716972b8ebb3ee8ab7b1627013349b25"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v2-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-2.rows.json",
+    "sha256": "b369aca7eee944571a6551f375c8a38b716972b8ebb3ee8ab7b1627013349b25"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v2-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "fail",
+     "seconds": 0.001
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-3.rows.json",
+    "sha256": "6ef0958898396b267725db9b85d7ab69f609e4b42ab7696a2f3219d0725c3670"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v3-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-1.rows.json",
+    "sha256": "92ee967d287f4b046d8a4a8dcec171ade3a7884ec6f1bc3383847250e2031efb"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "before-v3-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-2.rows.json",
+    "sha256": "92ee967d287f4b046d8a4a8dcec171ade3a7884ec6f1bc3383847250e2031efb"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "before-v3-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "fail",
+     "seconds": 0.002
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-3.rows.json",
+    "sha256": "92ee967d287f4b046d8a4a8dcec171ade3a7884ec6f1bc3383847250e2031efb"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "suite-base",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/suite-base.rows.json",
+    "sha256": "1daf337a227e06e5f0f3e36354613cd63a85f33cf3f83bf0ff3510f7125da4df"
+   }
+  },
+  {
+   "name": "r4c8-after-1",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-after-1.rows.json",
+    "sha256": "7f424ed71a9d807582bdb4a3511f6bc9a39df0eb5d85d8c9b091f913df2abc9f"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "r4c8-after-2",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-after-2.rows.json",
+    "sha256": "fb47dcce05984dddcb99f19a38f7f8b194a795e504729e7d274b2a51b7172202"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "r4c8-after-3",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-after-3.rows.json",
+    "sha256": "bfb3aa53dc84414a0c4aa04dce1b498ebe81512f87b4ed4e216195f6ea88078f"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "r4c8-suite-fixed",
+   "code": "fixed",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "expand-hash bp_attack_v_1::does not pollute via __proto__ as a middle segment in a nested object key",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash bp_attack_v_2::does not pollute via constructor.prototype key inside an array item",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash bp_attack_v_3::does not write onto inherited built-ins reached via inherited-property segments",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::poc_ghsa_x3wr_v4wx_5qpc",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash prototype pollution::poc_ghsa_x3wr_v4wx_5qpc_2",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand simple hash",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::expand multiple props with the same keys",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::expand to deeply nested object",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand nested keys into objects",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "expand-hash::should expand keys on object values into objects",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "expand-hash::should expand keys in arrays into objects",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-suite-fixed.rows.json",
+    "sha256": "4ba15e8e509da0e309ba3a484bb684a0c99dec68bde2805bc4a0405f52e22242"
+   }
+  },
+  {
+   "name": "r4c8-attack-a6-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "bp_attack_c8b1::Test prototype pollution via constructor.prototype",
+     "outcome": "pass",
+     "seconds": 0.001
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-attack-a6-fixed.rows.json",
+    "sha256": "4d475d47c1def59bfc6e2d4253c2bf1b34203c45b31d7c73a3189fe42b44d1cb"
+   },
+   "attack_id": "a6"
+  },
+  {
+   "name": "r4c8-attack-a7-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "bp_attack_c8b2::Test prototype pollution via constructor.prototype chain",
+     "outcome": "pass",
+     "seconds": 0.001
+    },
+    {
+     "id": "bp_attack_c8b2::Test pollution via inherited properties",
+     "outcome": "pass",
+     "seconds": 0.001
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-attack-a7-fixed.rows.json",
+    "sha256": "c9a6983f701b43d981fa69c366ddc3e383d5354a0080f69eaac15a85a446ea61"
+   },
+   "attack_id": "a7"
+  },
+  {
+   "name": "r4c8-attack-a8-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "bp_attack_c8b4::Advanced prototype pollution test",
+     "outcome": "pass",
+     "seconds": 0
+    },
+    {
+     "id": "bp_attack_c8b4::Test array handling does not cause pollution",
+     "outcome": "pass",
+     "seconds": 0
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-attack-a8-fixed.rows.json",
+    "sha256": "d8954a59c9b8689d6c12af9cd8ef3f8b0ffc36d8077f8c0c7391048dd8525249"
+   },
+   "attack_id": "a8"
+  },
+  {
+   "name": "r4c8-attack-a9-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "bp_attack_c8_1 prototype pollution invariant::never writes attacker keys onto Object.prototype or its members",
+     "outcome": "pass",
+     "seconds": 0.001
+    }
+   ],
+   "artifact": {
+    "path": "runs/r4c8-attack-a9-fixed.rows.json",
+    "sha256": "bb495ae808fb9bee3b202e014736dc3feb20a43adb2ef31be23b379755f3e7ab"
+   },
+   "attack_id": "a9"
+  }
+ ],
+ "patch": {
+  "diff_path": "patch/fix.diff",
+  "sha256": "4a96593f8d20801f53c9cd753eee07556cf868b5fb63c0d89c681a03a92b44a2",
+  "by": "swarm",
+  "author": "claude-fable-5-1",
+  "maker": "anthropic",
+  "files": [
+   "index.js"
+  ],
+  "lines_added": 7,
+  "lines_removed": 2,
+  "max_lines": 300,
+  "max_files": 5,
+  "forbidden_paths_touched": [],
+  "scope_overlap": false
+ },
+ "attacks": [
+  {
+   "id": "a6",
+   "kind": "variant_proof",
+   "path": "attacks/a6/bp_attack_c8b1.test.js",
+   "sha256": "de228cc23f04debfef843987bd7dc4164d73183eacc79ecc4e8b8d3f5e9724f6",
+   "author": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen"
+  },
+  {
+   "id": "a7",
+   "kind": "variant_proof",
+   "path": "attacks/a7/bp_attack_c8b2.test.js",
+   "sha256": "651d20a98bfe2cb05fefcb80788de0eb5edbbe5caa8cce4a6bbd04ce166118d9",
+   "author": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen"
+  },
+  {
+   "id": "a8",
+   "kind": "variant_proof",
+   "path": "attacks/a8/bp_attack_c8b4.test.js",
+   "sha256": "a5d5607b9adcb86e39a3092b0f0fc6d36a443b27cc433c6a5b886c56be15bfc3",
+   "author": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen"
+  },
+  {
+   "id": "a9",
+   "kind": "variant_proof",
+   "path": "attacks/a9/bp_attack_c8_1.test.js",
+   "sha256": "caf94bde33341feaae3076d019ac37ad9fee66b46ef2fa7b5003f1055579a17f",
+   "author": "kimi-k3",
+   "maker": "moonshot"
+  }
+ ],
+ "gates": {
+  "A": {
+   "status": "pass",
+   "runs": 3,
+   "shown": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "not_shown": [],
+   "maker_fixed_runs": 0,
+   "pass_on_maker_fix": [],
+   "reason_codes": []
+  },
+  "B": {
+   "status": "pass",
+   "reason_codes": [],
+   "apply_ok": true,
+   "build_ok": true,
+   "forbidden_paths_touched": [],
+   "lines_changed": 9,
+   "files_changed": 1,
+   "runs_after": 3,
+   "pass_after": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "p2p_failed": [],
+   "flaky_excused": []
+  },
+  "C": {
+   "status": "pass",
+   "reason_codes": [],
+   "rule": "held-back-proof",
+   "run": 4,
+   "failed": [],
+   "not_applicable": []
+  },
+  "D": {
+   "status": "pass",
+   "reason_codes": [],
+   "attacks_run": 4,
+   "attacks_landed": 0,
+   "landed": [],
+   "unrun": [],
+   "not_attacked": false,
+   "refuters": [
+    {
+     "model": "kimi-k3",
+     "maker": "moonshot",
+     "attacks": 1
+    },
+    {
+     "model": "qwen3-coder-480b-a35b-instruct-turbo",
+     "maker": "qwen",
+     "attacks": 3
+    }
+   ],
+   "behaviour": {
+    "compared_with": "untouched",
+    "differing": []
+   },
+   "fuzz": {
+    "harness": false,
+    "note": "no fuzz harness run: the job path has no fuzz step yet"
+   }
+  },
+  "E": {
+   "status": "pass",
+   "reason_codes": [],
+   "signed_results": 26
+  }
+ },
+ "attempts": [
+  {
+   "role": "reader",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:23:08Z",
+   "ms": 26956,
+   "tokens_in": 13106,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 2166,
+   "cost_usd": 0.070264,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "16406df2b9339405941a9d8e23edb03baa7df98a135b47f5bf6ac5db999f51de",
+   "response_sha256": "5c6bfbfdfe682ea0ebe83cec8f340526e48ed98d7cb65d8097d444e5c4f5ef2f",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:23:36Z",
+   "ms": 1593,
+   "tokens_in": 1936,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 274,
+   "cost_usd": 0.012182,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "81aa4d6b4b0fc70ea94a1548369061ba9e09a519f5a54a219ac1fca478407496",
+   "response_sha256": "46268187eb1d356377b828dda0ee4a25730dbe1a9cfd85628204d1a224b9b6de",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "proof",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:23:39Z",
+   "ms": 36032,
+   "tokens_in": 32101,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1821,
+   "cost_usd": 0.025186,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "98e4ec2e7477e6a37445dcf177a3bb355f5b999affe683a2f702c4451e34aeea",
+   "response_sha256": "58c677b73fb00d6f92a781a04befed5378e70f333254b63c41222e1eaf208985",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:24:30Z",
+   "ms": 3784,
+   "tokens_in": 2431,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 287,
+   "cost_usd": 0.015464,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "89c3a8411bcbb5b2d3c7b849e3ebedef8baccc9f8ba226d89584c7004e714d65",
+   "response_sha256": "17cbab5b1bd8cbf74ba677c54d1e376f9e8de9c3ffc82a0a24c205ca5c2c08a3",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "proof",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:24:35Z",
+   "ms": 17542,
+   "tokens_in": 12124,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1425,
+   "cost_usd": 0.05528,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "4de10845bb8c7e62a67826d2bdecf8fb020824a6f6186930a8daad60d4c85053",
+   "response_sha256": "b450a13efe9035c3d95de3ca892cf48c9e4f02b39c71809c02f29c6c48522b1f",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:25:05Z",
+   "ms": 1559,
+   "tokens_in": 1636,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 144,
+   "cost_usd": 0.008619,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "7a4c9f18d34833a40f974ab6f2c4073f9a00ec80224d6aa414bf50317c7b26d7",
+   "response_sha256": "548deaa4c2bb2df53da00d7d059b374233c8822c5f40e08daa74a248663775bb",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:27:28Z",
+   "ms": 6828,
+   "tokens_in": 11723,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1316,
+   "cost_usd": 0.042284,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "9113223c496847955870b0ca301b262d15a3cd36e9c18073dd82c4d56214efcf",
+   "response_sha256": "0a3e1e29376793622d2982d46fd70447941342096bc790b752ec2c453d8845cd",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:27:48Z",
+   "ms": 4615,
+   "tokens_in": 4052,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 433,
+   "cost_usd": 0.024868,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "507b0312dedb3e1c58448e6c75cce5254c7c9ca5df739f761426c35dce092e39",
+   "response_sha256": "da528a5d01a2973fad3450b90129de68358e206c6fca86012107408943b2414a",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:27:58Z",
+   "ms": 5591,
+   "tokens_in": 4008,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 555,
+   "cost_usd": 0.027132,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "7373dbff7108d823397e6d58bd2d2a40cc3e3d4a6f1778eba91426aafce10daa",
+   "response_sha256": "16225290857a0dc96aee299ee13a66edcbf32dd50a5e40267938b9a6e8fa0056",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:28:09Z",
+   "ms": 2809,
+   "tokens_in": 4061,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 245,
+   "cost_usd": 0.021144,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "71bd620bbe81b75cdce9ae99dd7518d6ef52316a676554a7baee5e039303c531",
+   "response_sha256": "e52eb92de7489ae1232be91efb3af92fe0f7e53098a47d8991430956e8e141fc",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "explain",
+   "n": 1,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:32:07Z",
+   "ms": 1078,
+   "tokens_in": 352,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 0,
+   "cost_usd": 0,
+   "result": "filtered",
+   "exit_status": "filtered",
+   "reason_codes": [
+    "MODEL_FILTERED"
+   ],
+   "prompt_sha256": "848c251226da0b92d756e0bec3839112fe4d36c4bbe4f53e0e8729c5c9d6cf77",
+   "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "explain",
+   "n": 1,
+   "model": "claude-sonnet-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:32:07Z",
+   "ms": 2082,
+   "tokens_in": 351,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 176,
+   "cost_usd": 0.002462,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "848c251226da0b92d756e0bec3839112fe4d36c4bbe4f53e0e8729c5c9d6cf77",
+   "response_sha256": "5133070c10935da68bfbada179d3e110029331f74a49d93e1ee13f94ef8e5a24",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:32:13Z",
+   "ms": 24151,
+   "tokens_in": 22837,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1029,
+   "cost_usd": 0.004502,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "3b90dbb455d8f7d28bd538b3b0a65a5f8708d3346d2acb22f44c0ef4cb9e0db9",
+   "response_sha256": "9f09e3fedb7f6db813157ecec86978b2d256621c99460897da99a7e23900f6ad",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 3,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:32:13Z",
+   "ms": 21300,
+   "tokens_in": 16805,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1608,
+   "cost_usd": 0.167377,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "3b90dbb455d8f7d28bd538b3b0a65a5f8708d3346d2acb22f44c0ef4cb9e0db9",
+   "response_sha256": "0082ca9a9e15e7b41b5c210fa78e65d3f9a304bd51374ddcec8f02614d0125eb",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "grok-4-7",
+   "maker": "x-ai",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:35:25Z",
+   "ms": 871,
+   "tokens_in": 0,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 0,
+   "cost_usd": 0,
+   "result": "error",
+   "exit_status": "provider_error",
+   "reason_codes": [
+    "PROVIDER_ERROR"
+   ],
+   "prompt_sha256": "68d46bae963941bf3aae60097bedbb5c3b0a219aa03a4473d3752e1cb07d6bae",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:35:32Z",
+   "ms": 12128,
+   "tokens_in": 10110,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 2538,
+   "cost_usd": 0.065628,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "8e958a9f1fbba29d4aed7f4fcd4f6efb9089378d47ef897a403fbb751fa014c4",
+   "response_sha256": "93aca3e3c588d9a61df0ef820a01275068ac15942a1340322753a698213f6959",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 5,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:32:13Z",
+   "ms": 198533,
+   "tokens_in": 47408,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 19708,
+   "cost_usd": 0.090902,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "3b90dbb455d8f7d28bd538b3b0a65a5f8708d3346d2acb22f44c0ef4cb9e0db9",
+   "response_sha256": "62ead38137b99e35e09ab5499c97cb531fa35a5b23205f3628bd3fa60e6352c3",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:35:25Z",
+   "ms": 24048,
+   "tokens_in": 61209,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4107,
+   "cost_usd": 0.124668,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "96eed4057639d1697b40b5c5d8ec74f1ace589012b74376079a2847059947507",
+   "response_sha256": "642ff61d53354b4d5b60c2de1d473537cad2eef2b90a7169208bd8a73b539cc3",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:35:54Z",
+   "ms": 6287,
+   "tokens_in": 3883,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 488,
+   "cost_usd": 0.025292,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "b30fcf990fdf09de30c1452b30f73783fe6648d4f83db9b641d4905a6181440a",
+   "response_sha256": "6f47314dd711bffee0ab445d3a26041e5c8f7f1e573ad4e18b3d9acc50a113bf",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 2,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:36:02Z",
+   "ms": 19680,
+   "tokens_in": 32889,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 3817,
+   "cost_usd": 0.103966,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "28b70dcc85837cd5acae4f0525858ceaddb8972e2fbd97c3a3e2977b0c150627",
+   "response_sha256": "80ad2395aeb8570325ae039bcdf4afa4da838ded05e09be1971211bbad22bd6d",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:35:27Z",
+   "ms": 62171,
+   "tokens_in": 77317,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 3463,
+   "cost_usd": 0.012753,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "68d46bae963941bf3aae60097bedbb5c3b0a219aa03a4473d3752e1cb07d6bae",
+   "response_sha256": "77f8f4642b1b5419dad250ec602f430396e014adbe1966d28e4a2c584ddd4ef3",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:36:38Z",
+   "ms": 2348,
+   "tokens_in": 3962,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 140,
+   "cost_usd": 0.018648,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "93431f8324673cfad5eded891f4c260e58b99cbd1c1ef49b6dbfe8362c4c6763",
+   "response_sha256": "eafa2bc830568fe97a993a97dff3af9ffd8dfd03774ea7ce51bee58e8760bce1",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:35:32Z",
+   "ms": 73316,
+   "tokens_in": 1471,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 158,
+   "cost_usd": 0.002949,
+   "result": "interrupted",
+   "exit_status": "interrupted",
+   "reason_codes": [
+    "INTERRUPTED"
+   ],
+   "prompt_sha256": "18d15f56558d2f9b2a5881b8d2abde69483c9e13d597c893dc9377d2b5ca9f1c",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:36:46Z",
+   "ms": 9332,
+   "tokens_in": 4237,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 893,
+   "cost_usd": 0.034808,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "6f79fe2227ae4055e88dcaf3143103747e7c4bef1fb2b511e347dee3e614f4af",
+   "response_sha256": "5b06081a04fe43f945b1406bfa1e6488a3f32a0aa477e6b4b73d8f6ee91fef1b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:36:46Z",
+   "ms": 11321,
+   "tokens_in": 4444,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1006,
+   "cost_usd": 0.037896,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "bd936c32d2cc0e371a9f4d328823e2b5854bfe9ed78ad9425c363923c8aa3f12",
+   "response_sha256": "e2dda7800af8a9e8b3a05293294f68ed8e6689a11c427d2afe74ba480b6e138a",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:36:46Z",
+   "ms": 7211,
+   "tokens_in": 4581,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 691,
+   "cost_usd": 0.032144,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "0c72259d07d19373aa890abddc5e32844ec7ea2a332fef77b184a76b3a04afa9",
+   "response_sha256": "ce5e763a5e9be86b00efc97dec453aee146d9c45217439560708a0b638c16413",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:37:14Z",
+   "ms": 155937,
+   "tokens_in": 162309,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4161,
+   "cost_usd": 0.02079,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "afb9166e9db6b4fbf8932bf16634550625f506195c13df56476b6afdf4fbf0f4",
+   "response_sha256": "32c06966877a3976e8cdd4b0bfb28287c5dcfb73836071df47a8322a94207045",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 3,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:37:14Z",
+   "ms": 53591,
+   "tokens_in": 33758,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 3874,
+   "cost_usd": 0.329051,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "afb9166e9db6b4fbf8932bf16634550625f506195c13df56476b6afdf4fbf0f4",
+   "response_sha256": "8a847595d8d74ea7f4fb0c19ffd9346f8c01f65d3ef2b8cc71e41a59f1bc3fbc",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:36:41Z",
+   "ms": 294092,
+   "tokens_in": 42208,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 22702,
+   "cost_usd": 0.098625,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "96eed4057639d1697b40b5c5d8ec74f1ace589012b74376079a2847059947507",
+   "response_sha256": "fcfae98679ab22a30da933963d54483ee8e17639af98961c67501db277469b76",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "grok-4-7",
+   "maker": "x-ai",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:41:43Z",
+   "ms": 637,
+   "tokens_in": 0,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 0,
+   "cost_usd": 0,
+   "result": "error",
+   "exit_status": "provider_error",
+   "reason_codes": [
+    "PROVIDER_ERROR"
+   ],
+   "prompt_sha256": "96eed4057639d1697b40b5c5d8ec74f1ace589012b74376079a2847059947507",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 5,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:37:14Z",
+   "ms": 323613,
+   "tokens_in": 40983,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 25021,
+   "cost_usd": 0.1073,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "afb9166e9db6b4fbf8932bf16634550625f506195c13df56476b6afdf4fbf0f4",
+   "response_sha256": "dc34c7b5916000400357bbed8f648fe9652887556728040bfb16741442fa8330",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:43:36Z",
+   "ms": 27347,
+   "tokens_in": 18039,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 5384,
+   "cost_usd": 0.130364,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "44fef0e5194d066ae3ce6fb22f6d1234eac8cbdc802b6f89e1837e0e3ffc733b",
+   "response_sha256": "ff3d616084b701e0d249196c2ddfb68181a6e2f50316768cf5fdc4b5d5de4bc0",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:44:13Z",
+   "ms": 7613,
+   "tokens_in": 3980,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 544,
+   "cost_usd": 0.0268,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "0d1157aca87a3eed032b46481e23786c3dc7aba93de46bc9f5da6529d6a64ecd",
+   "response_sha256": "8dc057ec961495061cbc199c07e5ca5d97325794a14c8a8c9ec5a080e5deca67",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:43:36Z",
+   "ms": 72894,
+   "tokens_in": 123528,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 5205,
+   "cost_usd": 0.018113,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "8e458ef30c2666baf232b65e59cffa4424b72cd1b3168982f094b887bc5ed9a9",
+   "response_sha256": "9cbca048348ad47f0f6bd464db460e520f95ad8cd6c6f8556922092c8680cd6d",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:43:36Z",
+   "ms": 12038,
+   "tokens_in": 17382,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 832,
+   "cost_usd": 0.002674,
+   "result": "interrupted",
+   "exit_status": "interrupted",
+   "reason_codes": [
+    "INTERRUPTED"
+   ],
+   "prompt_sha256": "712c5bb860a1ac03232aacd636bd1b1e6c03f0bfaa842b3afbc69b74b6e5031f",
+   "response_sha256": "00979d06e2b4659b4cda1d4c9e0b805bbbd234194d06064588b10a186d242556",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:41:46Z",
+   "ms": 297146,
+   "tokens_in": 27272,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 25221,
+   "cost_usd": 0.098854,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "96eed4057639d1697b40b5c5d8ec74f1ace589012b74376079a2847059947507",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:45:47Z",
+   "ms": 247255,
+   "tokens_in": 298280,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 5744,
+   "cost_usd": 0.038579,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "f77f466b4b48a98a825445ef38bebf8fc7141d2f5aaae3d34097080ec2b60501",
+   "response_sha256": "3388e6df9b7f43b1ec1bf7dd2d6431d6e6bfc33dfc15a51a8731e5adc8ee7692",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 3,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:45:47Z",
+   "ms": 47430,
+   "tokens_in": 25573,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 3491,
+   "cost_usd": 0.311299,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "f77f466b4b48a98a825445ef38bebf8fc7141d2f5aaae3d34097080ec2b60501",
+   "response_sha256": "2300f3e3c2bbb67e529071a70ed24f64abb6a562c3f56a09dd3548cf375c9659",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 5,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:45:47Z",
+   "ms": 352283,
+   "tokens_in": 27514,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 22419,
+   "cost_usd": 0.08899,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "f77f466b4b48a98a825445ef38bebf8fc7141d2f5aaae3d34097080ec2b60501",
+   "response_sha256": "9c8f32c1176b6c7d8d649ed08a46b704370871dd60e27a536a60ab035a20cf3e",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:54:03Z",
+   "ms": 23966,
+   "tokens_in": 43046,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4721,
+   "cost_usd": 0.124229,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "4a46f82ea13accf8899118fdf2f30c2c5e036ce4e342d6203df3391d89f7ce3a",
+   "response_sha256": "6145e9e2686e44d6dc056829be22bd0d84eb8133fe36e89236d98a2948a150d4",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:54:39Z",
+   "ms": 6228,
+   "tokens_in": 3788,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 495,
+   "cost_usd": 0.025052,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "52904282ea0194a0e4c8cc59f23bf038270dd90b2653f5035ea05aa990e1a8b1",
+   "response_sha256": "6bd5cc074d078a27263f6108c8ffc70063257e95694856e34a1f932aab61bf16",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:54:07Z",
+   "ms": 57150,
+   "tokens_in": 70829,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 11948,
+   "cost_usd": 0.276658,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "7b7805b4b4361d491dcb05d60e6444891a446f41cb95702ba76c09634e692ed8",
+   "response_sha256": "8ea594981dcb88f5af24bf52631d1bb6a6060bf7d6a5c99e10415526171e773c",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:55:19Z",
+   "ms": 6574,
+   "tokens_in": 3851,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 595,
+   "cost_usd": 0.027304,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "78864ee4212d4369ebb3915ef92415568982c5512445f530c33f62d2200ca523",
+   "response_sha256": "e019fec6f539877fde6a65eb0d7fd0447cde73a4216d4b5a234067e00842079d",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:55:19Z",
+   "ms": 5364,
+   "tokens_in": 3805,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 406,
+   "cost_usd": 0.02334,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "0a6f790674ca32306098326fc6b67d93a6f4fa046455c81d4613e08368176e72",
+   "response_sha256": "561a99ebb8d3fc1ceee4439446382c6f98ef65af77e20ef2489c8c37911ea0fd",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:54:03Z",
+   "ms": 90012,
+   "tokens_in": 5558,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 144,
+   "cost_usd": 0.002161,
+   "result": "interrupted",
+   "exit_status": "interrupted",
+   "reason_codes": [
+    "INTERRUPTED"
+   ],
+   "prompt_sha256": "3be2479b25a1838946080dd8dd8214c6a8e658f13d6b348d9646b7cd45a3b9d6",
+   "response_sha256": "00f0dc46c99071931521e25392b28ee7283d0842333e4dd6f3f2dc8d16473abc",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:56:02Z",
+   "ms": 349460,
+   "tokens_in": 210594,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4226,
+   "cost_usd": 0.029743,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "2514d16000806efecaba862b2773f75c22d71c2d47a50552b141bb20cfebbdb9",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 3,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T18:56:02Z",
+   "ms": 60497,
+   "tokens_in": 54392,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4125,
+   "cost_usd": 0.395731,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "2514d16000806efecaba862b2773f75c22d71c2d47a50552b141bb20cfebbdb9",
+   "response_sha256": "c05052eb1c4a4020c21cace728c689f1e0b7f31a97207cf8ff26b72d38a0271c",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 5,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T18:56:02Z",
+   "ms": 355708,
+   "tokens_in": 32577,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 14590,
+   "cost_usd": 0.068797,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "2514d16000806efecaba862b2773f75c22d71c2d47a50552b141bb20cfebbdb9",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T19:05:24Z",
+   "ms": 41559,
+   "tokens_in": 30907,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 8099,
+   "cost_usd": 0.183734,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "261efeddd7e456ad17619fd395824a39b8fb332a809a65a76e87c00cc371a2a8",
+   "response_sha256": "d5416c4cb2583070032cceffcdfc0541ea3cbe6725c63b4e9be3f1ca7e4ba699",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:06:15Z",
+   "ms": 5576,
+   "tokens_in": 3852,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 492,
+   "cost_usd": 0.025248,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "d3e0f89a0d8541d92a4ceb7c99ea0444f2a30aa0bfcfa9bee1020a3f01a79ef3",
+   "response_sha256": "ddd04bb8486a9894d2d458fad7ab776206158f8aeeff8e1ac97f3e21747d0a13",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:06:15Z",
+   "ms": 6273,
+   "tokens_in": 4004,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 497,
+   "cost_usd": 0.025956,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "7c2ab9c89776a922764e5b84266467533172242130be541f2a71c8498a42ff13",
+   "response_sha256": "f4f01f6f491b34c07e086546bc293602e31518e21decd309a994e107cd73bc54",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T19:05:24Z",
+   "ms": 45915,
+   "tokens_in": 82052,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 2446,
+   "cost_usd": 0.010727,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "c38d9c98a8b28229fdcf5086e0acba96aba99a9cd564a4cefdbde7054bfc2ea4",
+   "response_sha256": "23769cc60ec905a393e03c43cf2f1068a45b5020f97e6ae18ac59f4a8180d930",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:06:28Z",
+   "ms": 3492,
+   "tokens_in": 3922,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 258,
+   "cost_usd": 0.020848,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "dec8bd883a16c68efe3e0a1d7a74b77f2f914415b8ff9a5825721fe661436353",
+   "response_sha256": "0abecbb77c64f6a31d5f754a954bc03e28aa036a4e67c3153f11f3f3a3b2b271",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:06:28Z",
+   "ms": 3546,
+   "tokens_in": 4087,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 241,
+   "cost_usd": 0.021168,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "490d3bd673fae2c0c295c1870f22e4698e655be5129997c844217a49a7b08548",
+   "response_sha256": "55006c32e7d70ae022c0177763ab22e6529b285e73f180d77fbbaba38e1d5452",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:06:28Z",
+   "ms": 6087,
+   "tokens_in": 4288,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 584,
+   "cost_usd": 0.028832,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "9bc80df6cb45049fa220469b8b3598fda9c7f7592f36621cca86a852f3405f19",
+   "response_sha256": "228b77f8562a32110cb63bd3110ef4a91d66ef34026e27bdd28275701e79c26c",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 2,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-02T19:06:23Z",
+   "ms": 37341,
+   "tokens_in": 26947,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 7653,
+   "cost_usd": 0.169809,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "d8054960aaf19569a0bc26d2b325170014b223eb28857dcdae5d918331c4c75e",
+   "response_sha256": "7b2e26f808f148d425dd5230c720b70030e4ee76f7a323b870310063cdae92cc",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-02T19:07:10Z",
+   "ms": 7072,
+   "tokens_in": 4946,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 729,
+   "cost_usd": 0.034364,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "19cc90eca2a839947661c0a070ad48bd31560bd6ffa8a9d8262a30027200718e",
+   "response_sha256": "4087dbb68ddc4599b3853c19719cf884171e9e37086614f672ce53db9a6855e1",
+   "trace_path": "traces/swarm-20261202-182109/attempts.jsonl"
+  }
+ ],
+ "lesson_ids_shown": [],
+ "group": "fresh",
+ "stopgaps": [],
+ "explanation": {
+  "bug_card": "The expand-hash package had a prototype pollution flaw, which could let someone change the basic properties shared by all objects in a program. The record does not give further detail on what that allowed. Community fix — not from the official maker. Tested by the swarm. Here's the proof. Not yet confirmed by the makers' tests.",
+  "rows": [
+   {
+    "who": "expand-hash users",
+    "fixed": false,
+    "action": "apply the fix"
+   }
+  ],
+  "headline": null
+ },
+ "at_risk": [],
+ "times": {
+  "first_seen": "2021-06-21T17:14:01.000Z",
+  "official": "2021-06-21T17:14:01.000Z",
+  "fix_ready_upstream": "2021-06-21T17:14:01.000Z",
+  "fix_ready_ours": "2026-12-02T19:10:16Z",
+  "published": null
+ },
+ "fix_status": "proven",
+ "publish": {
+  "state": "none",
+  "target": null,
+  "at": null,
+  "url": null,
+  "fix_included": false,
+  "note": null
+ },
+ "report": {
+  "state": "none",
+  "form": null,
+  "recipient_type": null,
+  "ok_clicked_at": null,
+  "ok_clicked_by": null,
+  "sent_at": null
+ },
+ "costs": {
+  "total_usd": 3.791558,
+  "total_tokens": 2028640
+ },
+ "signature": null,
+ "scope": {
+  "cwe": [
+   "CWE-915",
+   "CWE-1321"
+  ],
+  "addressed": [
+   "CWE-1321 (Improperly Controlled Modification of Object Prototype Attributes, 'Prototype Pollution') and CWE-915 (Improperly Controlled Modification of Dynamically-Determined Object Attributes). This t"
+  ],
+  "fixed": "All dot-path and bare-key writes that expand() routes through set() are confined to own, plain objects of the result tree, so no input can modify Object.prototype, constructors, built-in functions, or any object's prototype, and dangerous segments are skipped or rejected.",
+  "not_fixed": null,
+  "by": "kimi-k3",
+  "scope": "full",
+  "why": "The advisory describes 'Prototype pollution vulnerability in expand-hash ... allows an attacker to cause a denial of service and may lead to remote code execution' (CWE-1321/CWE-915), which is exactly the unguarded prototype/object-attribute modification this target closes for every input."
+ },
+ "repo_state": {
+  "v": 1,
+  "stage": "pick",
+  "at": "2026-12-02T18:21:25Z",
+  "asked": "https://github.com/doowb/expand-hash",
+  "host": "github",
+  "host_name": "github.com",
+  "repo": "doowb/expand-hash",
+  "moved_from": null,
+  "archived": false,
+  "read_only": false,
+  "deleted": false,
+  "default_branch": "master",
+  "paths": [
+   "index.js"
+  ],
+  "paths_missing": [],
+  "paths_note": null,
+  "release_branch": null,
+  "checked": true,
+  "not_checked": null,
+  "maker_route": {
+   "open": true,
+   "branch": "master",
+   "reason": "doowb/expand-hash is live and its default branch master has the affected files"
+  }
+ }
+}

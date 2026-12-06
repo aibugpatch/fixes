@@ -1,0 +1,1 @@
+[{"id":"bp_attack_c8b2::Test prototype pollution via constructor.prototype chain","outcome":"pass","seconds":0.001},{"id":"bp_attack_c8b2::Test pollution via inherited properties","outcome":"pass","seconds":0.001}]

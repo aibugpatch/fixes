@@ -1,0 +1,8 @@
+<testsuite name="Mocha Tests" tests="6" failures="0" errors="0" skipped="0" timestamp="Wed, 02 Dec 2026 18:22:10 GMT" time="0.01">
+<testcase classname="expand-hash" name="expand simple hash" time="0.001"/>
+<testcase classname="expand-hash" name="expand multiple props with the same keys" time="0"/>
+<testcase classname="expand-hash" name="expand to deeply nested object" time="0"/>
+<testcase classname="expand-hash" name="should expand nested keys into objects" time="0.001"/>
+<testcase classname="expand-hash" name="should expand keys on object values into objects" time="0"/>
+<testcase classname="expand-hash" name="should expand keys in arrays into objects" time="0"/>
+</testsuite>

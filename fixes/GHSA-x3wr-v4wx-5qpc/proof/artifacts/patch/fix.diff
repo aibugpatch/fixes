@@ -1,0 +1,37 @@
+diff --git a/index.js b/index.js
+index a63f3bb..79de661 100644
+--- a/index.js
++++ b/index.js
+@@ -11,10 +11,11 @@ module.exports = function expand(value) {
+ 
+ function set(obj, prop, val) {
+   const segs = split(prop);
++  if (segs.indexOf('__proto__') !== -1) return;
+   const last = segs.pop();
+   while (segs.length) {
+     const key = segs.shift();
+-    obj = obj[key] || (obj[key] = {});
++    obj = (hasOwn(obj, key) && obj[key]) || (obj[key] = {});
+   }
+   obj[last] = val;
+ }
+@@ -23,7 +24,7 @@ function split(str) {
+   const segs = str.split('.');
+   const keys = [];
+   for (let i = 0; i < segs.length; i++) {
+-    const seg = segs[i];
++    let seg = segs[i];
+     while (seg.slice(-1) === '\\') {
+       seg = seg.slice(0, -1) + '.' + (segs[++i] || '');
+     }
+@@ -32,6 +33,10 @@ function split(str) {
+   return keys;
+ }
+ 
++function hasOwn(obj, key) {
++  return Object.prototype.hasOwnProperty.call(obj, key);
++}
++
+ function isObject(val) {
+   return val !== null && typeof val === 'object';
+ }
