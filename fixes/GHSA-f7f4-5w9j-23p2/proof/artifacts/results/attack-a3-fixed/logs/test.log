@@ -1,0 +1,14 @@
+Loaded suite -e
+Started
+TestBpAttackB4OriginalVulnerability: 
+  test_bp_attack_b4_mp3_method_also_protected:		.: (0.009680)
+  test_bp_attack_b4_original_vulnerability_fixed:	.: (0.001328)
+
+Finished in 0.011973693 seconds.
+-------------------------------------------------------------------------------
+2 tests, 2 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+167.03 tests/s, 167.03 assertions/s
+
+exit=0

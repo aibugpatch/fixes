@@ -1,0 +1,13 @@
+Loaded suite -e
+Started
+TestBpAttackB1CommandInjection: 
+  test_bp_attack_b1_shell_injection_prevented:		.: (0.003998)
+
+Finished in 0.004861404 seconds.
+-------------------------------------------------------------------------------
+1 tests, 1 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+205.70 tests/s, 205.70 assertions/s
+
+exit=0

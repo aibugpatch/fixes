@@ -1,0 +1,26 @@
+Loaded suite -e
+Started
+BpAttackV1Test: 
+  test_params_text_to_mp3_injection:			.: (0.014655)
+BpAttackV2Test: 
+  test_params_language_to_speech_injection:		.: (0.000428)
+BpAttackV3Test: 
+  test_filename_to_mp3_injection:			.: (0.003125)
+Festivaltts4rTest: 
+  test_string_execute:					.: (0.009999)
+  test_to_mp3:						.: (0.010234)
+  test_to_mp3_really_creates_a_file:			.: (0.005373)
+  test_to_speech:					.: (0.009633)
+PocGhsaF7f45w9j23p22Test: 
+  test_poc_ghsa_f7f4_5w9j_23p2_2:			.: (0.003548)
+PocGhsaF7f45w9j23p2Test: 
+  test_poc_ghsa_f7f4_5w9j_23p2:				.: (0.001428)
+
+Finished in 0.061449784 seconds.
+-------------------------------------------------------------------------------
+9 tests, 13 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+146.46 tests/s, 211.55 assertions/s
+
+exit=0

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="test-unit">
+<testcase classname="TestBpAttackB1CommandInjection" name="test_bp_attack_b1_shell_injection_prevented" time="0.003998"></testcase>
+</testsuite></testsuites>

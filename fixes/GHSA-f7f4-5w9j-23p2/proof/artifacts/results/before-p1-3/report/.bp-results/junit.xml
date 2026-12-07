@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="test-unit">
+<testcase classname="PocGhsaF7f45w9j23p2Test" name="test_poc_ghsa_f7f4_5w9j_23p2" time="0.044039"><failure/></testcase>
+</testsuite></testsuites>

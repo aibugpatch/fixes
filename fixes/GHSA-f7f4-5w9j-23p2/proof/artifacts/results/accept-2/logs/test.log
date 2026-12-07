@@ -1,0 +1,18 @@
+Loaded suite -e
+Started
+Festivaltts4rTest: 
+  test_string_execute:					.: (0.017897)
+  test_to_mp3:						sh: 1: text2wave: not found
+sh: 1: text2wave: not found
+.: (0.041893)
+  test_to_mp3_really_creates_a_file:			.: (0.006680)
+  test_to_speech:					.: (0.057889)
+
+Finished in 0.125570408 seconds.
+-------------------------------------------------------------------------------
+4 tests, 7 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+31.85 tests/s, 55.75 assertions/s
+
+exit=0

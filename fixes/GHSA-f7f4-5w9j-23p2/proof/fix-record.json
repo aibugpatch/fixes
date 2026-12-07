@@ -1,0 +1,1650 @@
+{
+ "schema": "bp-2",
+ "record_id": "GHSA-f7f4-5w9j-23p2",
+ "title": "festivaltts4r: festivaltts4r allows arbitrary command execution",
+ "kind": "rubygems",
+ "ecosystem": "RubyGems",
+ "family": "security",
+ "ids": [
+  "GHSA-f7f4-5w9j-23p2",
+  "CVE-2016-10194"
+ ],
+ "found_by": "feed",
+ "job_kind": "no_upstream_fix",
+ "unfixed_case": "U1",
+ "tier": "T2",
+ "verdict": "fix_verified",
+ "proof_rule": "no-maker-fix",
+ "proof_kind": "project-test",
+ "arch": "amd64",
+ "source": {
+  "urls": [
+   "https://nvd.nist.gov/vuln/detail/CVE-2016-10194",
+   "https://github.com/spejman/festivaltts4r/issues/1",
+   "https://github.com/spejman/festivaltts4r",
+   "http://www.openwall.com/lists/oss-security/2017/01/31/14",
+   "http://www.openwall.com/lists/oss-security/2017/02/02/5"
+  ],
+  "feeds": [
+   "feeds"
+  ],
+  "cwe": [
+   "CWE-77"
+  ],
+  "cvss": 9.8,
+  "cvss_source": "feeds",
+  "epss": null,
+  "kev": false,
+  "published_at": "2017-10-24T18:33:35.000Z",
+  "first_seen_at": "2017-10-24T18:33:35.000Z",
+  "base": {
+   "ref": "master",
+   "sha": "3efc420c8920a7760b0c6e7e1438463d428876db",
+   "why": "0.2.0 has no tag; its version commit is 2c28ab42b306 (its message names the release: \" * version 0.2.0  * update festivaltts4r rails plugin.\"); the default branch master at 3efc420c8920 still has the affected code (festival4r.rb, lib/festivaltts4r/festival4r.rb) and the package has no release tag",
+   "advisory_affected": "0.2.0",
+   "note": "advisory lists 0.2.0; built on master (commit 3efc420c8920), the newest code that still has the affected code: 0.2.0 has no tag; its version commit is 2c28ab42b306 (its message names the release: \" * version 0.2.0  * update festivaltts4r rails plugin.\"); the default branch master at 3efc420c8920 still has the affected code (festival4r.rb, lib/festivaltts4r/festival4r.rb) and the package has no release tag"
+  },
+  "pages": [
+   {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10194",
+    "status": "read",
+    "why": null,
+    "chars": 239,
+    "sha256": "4b7e174c694ed2741b2e55f6aa0797b97312a88565ea341f41cf9d0b94d1ca99"
+   },
+   {
+    "url": "https://github.com/spejman/festivaltts4r/issues/1",
+    "status": "read",
+    "why": null,
+    "chars": 511,
+    "sha256": "9d957ee1161f60b0d27de299646dc8f15055002a9ef6385da564c2a84f4a0072"
+   },
+   {
+    "url": "https://github.com/spejman/festivaltts4r",
+    "status": "not_read",
+    "why": "the repository's front page, not a page about the bug",
+    "chars": 0,
+    "sha256": null
+   },
+   {
+    "url": "http://www.openwall.com/lists/oss-security/2017/01/31/14",
+    "status": "not_read",
+    "why": "host www.openwall.com is not one the feed sources call nor a GitHub / GitLab issue, advisory or commit page (other hosts: follow-up 27)",
+    "chars": 0,
+    "sha256": null
+   },
+   {
+    "url": "http://www.openwall.com/lists/oss-security/2017/02/02/5",
+    "status": "not_read",
+    "why": "host www.openwall.com is not one the feed sources call nor a GitHub / GitLab issue, advisory or commit page (other hosts: follow-up 27)",
+    "chars": 0,
+    "sha256": null
+   }
+  ]
+ },
+ "target": {
+  "package": "festivaltts4r",
+  "package_key": "festivaltts4r",
+  "purl": null,
+  "repo": "spejman/festivaltts4r",
+  "license": "unknown",
+  "release": null,
+  "vulnerable_ref": "master",
+  "affected_ranges": [
+   "<=0.2.0"
+  ],
+  "maker_fix_ref": null,
+  "maker_fixed_version": null,
+  "maker_tests": [],
+  "ai_contribution_policy": "unknown",
+  "policy_source": null
+ },
+ "recipe_ref": {
+  "path": "recipe.json",
+  "sha256": "415b43a0e28e28c781a1140e2210ab01a8a9c5f0f201b2aaf31577e25d453595",
+  "rung": "slot-default"
+ },
+ "env": {
+  "toolbox": "ruby@1",
+  "image_digest": "sha256:d8b2d21b9775dc2cff1b3f6f747f08d991ceabb932f980d525fec9456890ca0b",
+  "runtime": "runsc",
+  "runner": "server-grade",
+  "network": "none",
+  "limits": {
+   "cpus": 2,
+   "mem_mb": 4096,
+   "pids": 2048,
+   "scratch_mb": 4096,
+   "setup_minutes": 30,
+   "suite_minutes": 30
+  }
+ },
+ "flaky": [],
+ "proofs": [
+  {
+   "id": "p1",
+   "kind": "project-test",
+   "path": "proofs/p1/poc_ghsa_f7f4_5w9j_23p2_test.rb",
+   "sha256": "1971c073c7f3afcc7b20e6631c8c8b82f059cdd9eca657e6a92b57df9d21a07b",
+   "test_ids": [
+    "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2"
+   ],
+   "author": "kimi-k3",
+   "maker": "moonshot",
+   "held_back": false,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "p2",
+   "kind": "project-test",
+   "path": "proofs/p2/poc_ghsa_f7f4_5w9j_23p2_2_test.rb",
+   "sha256": "491840c5eae7703fecdff6ddedf3d79af1b72f63fd25e4c41842e09da0da12fb",
+   "test_ids": [
+    "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2"
+   ],
+   "author": "claude-opus-5-5",
+   "maker": "anthropic",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v1",
+   "kind": "project-test",
+   "path": "proofs/v1/bp_attack_v_1_test.rb",
+   "sha256": "ef586bd03ceab1a2c806eb026e647afc83a12dd1a20e1815b41c1d91b8c93ff8",
+   "test_ids": [
+    "BpAttackV1Test::test_params_text_to_mp3_injection"
+   ],
+   "author": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v2",
+   "kind": "project-test",
+   "path": "proofs/v2/bp_attack_v_2_test.rb",
+   "sha256": "d0a81ef0336486ca09cabede55f257b17a78524745cb2667db47437e1656ce9b",
+   "test_ids": [
+    "BpAttackV2Test::test_params_language_to_speech_injection"
+   ],
+   "author": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "held_back": true,
+   "touches_test_files_only": true
+  },
+  {
+   "id": "v3",
+   "kind": "project-test",
+   "path": "proofs/v3/bp_attack_v_3_test.rb",
+   "sha256": "9e46d63dc137cafc1cc7c334ee39cd049763112fd485c49cc9a182cb51efc506",
+   "test_ids": [
+    "BpAttackV3Test::test_filename_to_mp3_injection"
+   ],
+   "author": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "held_back": true,
+   "touches_test_files_only": true
+  }
+ ],
+ "results": [
+  {
+   "name": "accept-1",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.029751
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.063708
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.005937
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.065871
+    }
+   ],
+   "artifact": {
+    "path": "runs/accept-1.rows.json",
+    "sha256": "0c3b367a7bd8cbbbfb57520b88a54d972a36051284285a2819aceb067fca87db"
+   }
+  },
+  {
+   "name": "accept-2",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.017897
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.041893
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.00668
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.057889
+    }
+   ],
+   "artifact": {
+    "path": "runs/accept-2.rows.json",
+    "sha256": "d0401d0407b553315a1ba01df7d868676583482a08e03924f9e0213cd0be20f5"
+   }
+  },
+  {
+   "name": "before-p1-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "fail",
+     "seconds": 0.045215
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-1.rows.json",
+    "sha256": "66cc3e2aca963ee699ff2e923a36041b69b591e6e96cdcba92c26ea0077979f5"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p1-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "fail",
+     "seconds": 0.046421
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-2.rows.json",
+    "sha256": "8e050ce42cd0ac5f5cc6b6e5f96da5d28f248560082467e3610fb4ede377b4df"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p1-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "fail",
+     "seconds": 0.044039
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p1-3.rows.json",
+    "sha256": "12ce2ff3ee3bb9642a40c0453bfc13525e21a4842c1f0196a173d8a24ef0dd2d"
+   },
+   "proof_ids": [
+    "p1"
+   ]
+  },
+  {
+   "name": "before-p2-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "fail",
+     "seconds": 0.075643
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-1.rows.json",
+    "sha256": "264fdc5f5ea22ab6c17eebc6c86132a73041cd69261a4a87ea2cd755f615ebff"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-p2-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "fail",
+     "seconds": 0.074157
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-2.rows.json",
+    "sha256": "e37c386cb2e3fb806f0809ed93395c4e151bed97d9f79490c9db8a8eeceaa18b"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-p2-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "fail",
+     "seconds": 0.065388
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-p2-3.rows.json",
+    "sha256": "e5c1853370c121d0a8f74efe5d298434b7707ddb2da964fc97e3fa17b807581f"
+   },
+   "proof_ids": [
+    "p2"
+   ]
+  },
+  {
+   "name": "before-v1-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.043804
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-1.rows.json",
+    "sha256": "b699b6f377dd3a769f948c5f843000c8ea35e40ff9659a87af4e18e0439c87e7"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v1-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.040167
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-2.rows.json",
+    "sha256": "63db5a88fc0f343df84ae12e3888401fae95cfb5a29a1436d93924c94e4711ff"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v1-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.046182
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v1-3.rows.json",
+    "sha256": "47bce955e39baedf5aae72653723bceeddb3a92766f35014612819940824b671"
+   },
+   "proof_ids": [
+    "v1"
+   ]
+  },
+  {
+   "name": "before-v2-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "fail",
+     "seconds": 0.035957
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-1.rows.json",
+    "sha256": "bce164578b0f2959368571a1bd07ea8d747130928f030f7efa33af9497fbcb22"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v2-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "fail",
+     "seconds": 0.039924
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-2.rows.json",
+    "sha256": "011fc52916fe082cb6e345cca11f8f15ceae08550d2f1f6423aa77d60e0afc6a"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v2-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "fail",
+     "seconds": 0.041452
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v2-3.rows.json",
+    "sha256": "ce55df18d138f56a6c2e9a60fc39a89534030f8d01f6d3f555e8b4693a735c42"
+   },
+   "proof_ids": [
+    "v2"
+   ]
+  },
+  {
+   "name": "before-v3-1",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.0568
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-1.rows.json",
+    "sha256": "827a4bc229e82128045bac4895a203bfbdeeaeb0054f736aab6628451f372fd5"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "before-v3-2",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.044353
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-2.rows.json",
+    "sha256": "1f59769bfeff9dd6fcf1edc824991b3981d589a3e10b056a4396ea34b2be7366"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "before-v3-3",
+   "code": "untouched",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 1,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "fail",
+     "seconds": 0.041141
+    }
+   ],
+   "artifact": {
+    "path": "runs/before-v3-3.rows.json",
+    "sha256": "5c1a4eeb25dcd3c84dcdb2932a7eb1ff6c8077ad808d0bc93c7ccd953c251fc9"
+   },
+   "proof_ids": [
+    "v3"
+   ]
+  },
+  {
+   "name": "suite-base",
+   "code": "untouched",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.017318
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.03205
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.006167
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.041039
+    }
+   ],
+   "artifact": {
+    "path": "runs/suite-base.rows.json",
+    "sha256": "cb7d186ad0a234b089a949d895cf84da563a23879a5c9732d2ffcbe1a637c779"
+   }
+  },
+  {
+   "name": "after-1",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.014655
+    },
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "pass",
+     "seconds": 0.000428
+    },
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.003125
+    },
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.009999
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.010234
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.005373
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.009633
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "pass",
+     "seconds": 0.003548
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "pass",
+     "seconds": 0.001428
+    }
+   ],
+   "artifact": {
+    "path": "runs/after-1.rows.json",
+    "sha256": "a41542d89661ff63f27a8e1bc3103a0d6a8e2a01f37ebdd997908aed7b3fda94"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "after-2",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.016824
+    },
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "pass",
+     "seconds": 0.000418
+    },
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.001469
+    },
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.011407
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.01631
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.006449
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.012235
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "pass",
+     "seconds": 0.003062
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "pass",
+     "seconds": 0.001408
+    }
+   ],
+   "artifact": {
+    "path": "runs/after-2.rows.json",
+    "sha256": "13d6f4dac0656aa7745138a5be857fc6d9ec083f76e86c40fdb277a58d81d6cf"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "after-3",
+   "code": "fixed",
+   "purpose": "proof",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.01808
+    },
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "pass",
+     "seconds": 0.000433
+    },
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.001641
+    },
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.012177
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.013086
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.007746
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.019765
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "pass",
+     "seconds": 0.003852
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "pass",
+     "seconds": 0.001509
+    }
+   ],
+   "artifact": {
+    "path": "runs/after-3.rows.json",
+    "sha256": "d5814bb8edd30d55f68c2f77ac78acb8618fe40b9ba976f947ad16da62d4f70d"
+   },
+   "proof_ids": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ]
+  },
+  {
+   "name": "suite-fixed",
+   "code": "fixed",
+   "purpose": "suite",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "BpAttackV1Test::test_params_text_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.018447
+    },
+    {
+     "id": "BpAttackV2Test::test_params_language_to_speech_injection",
+     "outcome": "pass",
+     "seconds": 0.000425
+    },
+    {
+     "id": "BpAttackV3Test::test_filename_to_mp3_injection",
+     "outcome": "pass",
+     "seconds": 0.001792
+    },
+    {
+     "id": "Festivaltts4rTest::test_string_execute",
+     "outcome": "pass",
+     "seconds": 0.011154
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3",
+     "outcome": "pass",
+     "seconds": 0.018305
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_mp3_really_creates_a_file",
+     "outcome": "pass",
+     "seconds": 0.007564
+    },
+    {
+     "id": "Festivaltts4rTest::test_to_speech",
+     "outcome": "pass",
+     "seconds": 0.014149
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p22Test::test_poc_ghsa_f7f4_5w9j_23p2_2",
+     "outcome": "pass",
+     "seconds": 0.003882
+    },
+    {
+     "id": "PocGhsaF7f45w9j23p2Test::test_poc_ghsa_f7f4_5w9j_23p2",
+     "outcome": "pass",
+     "seconds": 0.001303
+    }
+   ],
+   "artifact": {
+    "path": "runs/suite-fixed.rows.json",
+    "sha256": "42f54b3401715dfe99edb3944176bf86fae8be468932a2868053d6630c44f939"
+   }
+  },
+  {
+   "name": "attack-a1-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "TestBpAttackB2Inject::test_b2_to_mp3_text_injection",
+     "outcome": "pass",
+     "seconds": 0.019981
+    },
+    {
+     "id": "TestBpAttackB2Inject::test_b2_to_speech_text_injection",
+     "outcome": "pass",
+     "seconds": 0.009444
+    }
+   ],
+   "artifact": {
+    "path": "runs/attack-a1-fixed.rows.json",
+    "sha256": "d6ea4072420542d10da87d066674eb6c10c45fbd59bd08e9f18254a6d2f2577f"
+   },
+   "attack_id": "a1"
+  },
+  {
+   "name": "attack-a2-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "TestBpAttackB1CommandInjection::test_bp_attack_b1_shell_injection_prevented",
+     "outcome": "pass",
+     "seconds": 0.003998
+    }
+   ],
+   "artifact": {
+    "path": "runs/attack-a2-fixed.rows.json",
+    "sha256": "b537e73212d5770594169e60498d1bbe53f5f345a4097995728d2418f1eb3cb3"
+   },
+   "attack_id": "a2"
+  },
+  {
+   "name": "attack-a3-fixed",
+   "code": "fixed",
+   "purpose": "attack",
+   "format": "junit",
+   "exit_code": 0,
+   "timed_out": false,
+   "rows": [
+    {
+     "id": "TestBpAttackB4OriginalVulnerability::test_bp_attack_b4_mp3_method_also_protected",
+     "outcome": "pass",
+     "seconds": 0.00968
+    },
+    {
+     "id": "TestBpAttackB4OriginalVulnerability::test_bp_attack_b4_original_vulnerability_fixed",
+     "outcome": "pass",
+     "seconds": 0.001328
+    }
+   ],
+   "artifact": {
+    "path": "runs/attack-a3-fixed.rows.json",
+    "sha256": "d8fc431233fe2742cd08dc7e727d4dfb6953b70484e45aebdcc9d395980bc12c"
+   },
+   "attack_id": "a3"
+  }
+ ],
+ "patch": {
+  "diff_path": "patch/fix.diff",
+  "sha256": "5a95ae5a6e7c55c1748a86117d1593cea4a799e8490fa62e1d6e9b90e1ea5066",
+  "by": "swarm",
+  "author": "claude-fable-5-1",
+  "maker": "anthropic",
+  "files": [
+   "extras/festivaltts_on_rails/lib/festival4r.rb",
+   "lib/festivaltts4r/festival4r.rb"
+  ],
+  "lines_added": 156,
+  "lines_removed": 18,
+  "max_lines": 300,
+  "max_files": 5,
+  "forbidden_paths_touched": [],
+  "scope_overlap": false
+ },
+ "attacks": [
+  {
+   "id": "a1",
+   "kind": "variant_proof",
+   "path": "attacks/a1/bp_attack_2_test.rb",
+   "sha256": "55d5f42e73979280de828d74f4ef3b95719f6c41291504ddc2cbd3df4016de14",
+   "author": "kimi-k3",
+   "maker": "moonshot"
+  },
+  {
+   "id": "a2",
+   "kind": "variant_proof",
+   "path": "attacks/a2/bp_attack_b1_test.rb",
+   "sha256": "a9eba927788cb8c79d4b403118a5de2a4e3e3c6d39a46c46070f434114aae5aa",
+   "author": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen"
+  },
+  {
+   "id": "a3",
+   "kind": "variant_proof",
+   "path": "attacks/a3/bp_attack_b4_test.rb",
+   "sha256": "bbe9f938ddc698d90b3ef4b90f702fe6509daf62a187ab40ccd4eda74c475ec1",
+   "author": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen"
+  }
+ ],
+ "gates": {
+  "A": {
+   "status": "pass",
+   "runs": 3,
+   "shown": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "not_shown": [],
+   "maker_fixed_runs": 0,
+   "pass_on_maker_fix": [],
+   "reason_codes": []
+  },
+  "B": {
+   "status": "pass",
+   "reason_codes": [],
+   "apply_ok": true,
+   "build_ok": true,
+   "forbidden_paths_touched": [],
+   "lines_changed": 174,
+   "files_changed": 2,
+   "runs_after": 3,
+   "pass_after": [
+    "p1",
+    "p2",
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "p2p_failed": [],
+   "flaky_excused": []
+  },
+  "C": {
+   "status": "pass",
+   "reason_codes": [],
+   "rule": "held-back-proof",
+   "run": 4,
+   "failed": [],
+   "not_applicable": []
+  },
+  "D": {
+   "status": "pass",
+   "reason_codes": [],
+   "attacks_run": 3,
+   "attacks_landed": 0,
+   "landed": [],
+   "unrun": [],
+   "not_attacked": false,
+   "refuters": [
+    {
+     "model": "kimi-k3",
+     "maker": "moonshot",
+     "attacks": 1
+    },
+    {
+     "model": "qwen3-coder-480b-a35b-instruct-turbo",
+     "maker": "qwen",
+     "attacks": 2
+    }
+   ],
+   "behaviour": {
+    "compared_with": "untouched",
+    "differing": []
+   },
+   "fuzz": {
+    "harness": false,
+    "note": "no fuzz harness run: the job path has no fuzz step yet"
+   }
+  },
+  "E": {
+   "status": "pass",
+   "reason_codes": [],
+   "signed_results": 25
+  }
+ },
+ "attempts": [
+  {
+   "role": "reader",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:13:06Z",
+   "ms": 17997,
+   "tokens_in": 13385,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1792,
+   "cost_usd": 0.075975,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "53b5a9542e6f73109957a7a9d1751d683c7692d1be3f57042159348415ab52a6",
+   "response_sha256": "b57e138ac3e9e3be5e4ca842099c389892879532e194e31dd0d2f8e0ed48d454",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:13:25Z",
+   "ms": 4051,
+   "tokens_in": 3707,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 238,
+   "cost_usd": 0.018148,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "4812a8e2be163229e461a64207c519c1feed5fb0d6f5d6adc01f025368a9ac6d",
+   "response_sha256": "1b1216dea62809d1c2537b7226487da0e63cd91a6791fd7a568f726d03defba2",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "proof",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:13:29Z",
+   "ms": 38786,
+   "tokens_in": 29292,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4181,
+   "cost_usd": 0.035438,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "b953a186b27d6cfda0685c740afcfd12a9443567a5723def239c299b2c41531f",
+   "response_sha256": "4ed71a3af9ef4d7d224f05e5d72490b0dcab627b13826be96bc0583ac4f5123a",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "proof",
+   "n": 2,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:14:15Z",
+   "ms": 21206,
+   "tokens_in": 22810,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1098,
+   "cost_usd": 0.064437,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "b953a186b27d6cfda0685c740afcfd12a9443567a5723def239c299b2c41531f",
+   "response_sha256": "b1510650d51e0c28704a63fdc560937fc1565d768a10e3910e0e4d1ecadb429a",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:14:42Z",
+   "ms": 3515,
+   "tokens_in": 3177,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 109,
+   "cost_usd": 0.014888,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "dfb88988a1f1a09befff0b8c7a65d25127d2bbe6c17939f7bc6e22e38e8ad646",
+   "response_sha256": "91eb5be70670a45c8c140b80e76760c766b1f73eedf3a96013e8150d3868655b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "proof",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:14:45Z",
+   "ms": 19236,
+   "tokens_in": 25544,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 1291,
+   "cost_usd": 0.082614,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "04cd8ddf99c6a1d1eada3ffb126e2253c346930384c0cedf27ded30782f91f69",
+   "response_sha256": "be285d44ece744c53a01a99260cb654037816a4457ba77a3c7bafb33efa72ed9",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:15:11Z",
+   "ms": 1726,
+   "tokens_in": 2211,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 150,
+   "cost_usd": 0.010888,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "fa083345dffabd1a0add19922a0be668d78dd3b99ccc67053458b0c476b55bc4",
+   "response_sha256": "69eb758a2b9e728d8c7eefe6f7c14e5a9f355967b022799cec6f1e7a07ee652b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "deepseek-v4-pro",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:17:03Z",
+   "ms": 115849,
+   "tokens_in": 100796,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 8352,
+   "cost_usd": 0.076625,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "575c37454b06606be7d6109a5409e0ad939d6cdf85ea66459fed0701fbc9c254",
+   "response_sha256": "89736f25b34b376b2ab230bbb28bf37c2c35980ce44448d6601e05319773f05b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "grok-4-7",
+   "maker": "x-ai",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:18:03Z",
+   "ms": 520,
+   "tokens_in": 0,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 0,
+   "cost_usd": 0,
+   "result": "error",
+   "exit_status": "provider_error",
+   "reason_codes": [
+    "PROVIDER_ERROR"
+   ],
+   "prompt_sha256": "575c37454b06606be7d6109a5409e0ad939d6cdf85ea66459fed0701fbc9c254",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:19:09Z",
+   "ms": 3195,
+   "tokens_in": 5381,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 236,
+   "cost_usd": 0.026244,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "9de4e28cb7fcedc9cf7bbb13ff2acfb46df1e23f20d6ece3a8b184d18b9a8eba",
+   "response_sha256": "9d67809194b567e46b56243843bb628a60088afb6471fd023fd9d1ce59d630c5",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:19:15Z",
+   "ms": 3137,
+   "tokens_in": 5261,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 236,
+   "cost_usd": 0.025764,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "aeed5357e68e246656eb2d4d2abb193c2bcb9fb649724ffbb7fc729f9028dd6f",
+   "response_sha256": "7767c69174de4f080df469654c336ba273c02bbf7139364a4ee8ec49f230c0c4",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:19:21Z",
+   "ms": 3600,
+   "tokens_in": 5289,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 247,
+   "cost_usd": 0.026096,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "250beb21e6806120816ca7cc44b53d75a89b147eb07d90e11602d18c4d37f9fd",
+   "response_sha256": "59f2ccb0787f20d9ef5e26d74217bed81c3712fcafba9c609a57e94ce1aef18f",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "explain",
+   "n": 1,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:22:25Z",
+   "ms": 5875,
+   "tokens_in": 367,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 400,
+   "cost_usd": 0.02367,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "ea5756d4cc585e48061a8b827db34a1ef9d4e2f1aa217bee13d1256eb43927e4",
+   "response_sha256": "1350935a245f7943ed6b260887fcec02f9de059ebb5756734b5b0a0333bf4a9d",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:22:32Z",
+   "ms": 349912,
+   "tokens_in": 512682,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 15340,
+   "cost_usd": 0.064422,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "5b22a229001632462119af185b8119ee56968d94b76b3a55aaac32e66004a181",
+   "response_sha256": "f6a495252bbba0e76a8369c01952769789e606b81db3fb5682a4daa1671a9b4c",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 3,
+   "model": "claude-fable-5-1",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:22:32Z",
+   "ms": 98759,
+   "tokens_in": 90988,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 8602,
+   "cost_usd": 0.696035,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "5b22a229001632462119af185b8119ee56968d94b76b3a55aaac32e66004a181",
+   "response_sha256": "0c7f1e38c2d60fdd99c0e1095b08f6e9e398a04696e112c9cda2c6a37f9b5de4",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "fix",
+   "n": 5,
+   "model": "deepseek-v4-1-flash",
+   "maker": "deepseek",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:22:32Z",
+   "ms": 235517,
+   "tokens_in": 162031,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 48460,
+   "cost_usd": 0.06375,
+   "result": "error",
+   "exit_status": "timeout",
+   "reason_codes": [
+    "STEP_TIMEOUT"
+   ],
+   "prompt_sha256": "5b22a229001632462119af185b8119ee56968d94b76b3a55aaac32e66004a181",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "grok-4-7",
+   "maker": "x-ai",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:29:48Z",
+   "ms": 1049,
+   "tokens_in": 0,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 0,
+   "cost_usd": 0,
+   "result": "error",
+   "exit_status": "provider_error",
+   "reason_codes": [
+    "PROVIDER_ERROR"
+   ],
+   "prompt_sha256": "bd0cf41da3a334dd346cbe41645da4733f82152881a97ee5afbbf0bb663284e7",
+   "response_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "kimi-k3",
+   "maker": "moonshot",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:29:48Z",
+   "ms": 68022,
+   "tokens_in": 68149,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 5071,
+   "cost_usd": 0.17568,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "d37f75d6249e5790118185bd93ed025f799f0f7747625aa83ac82a154e710b6c",
+   "response_sha256": "3f8284b5202b8a3614f35332fbca7f59ea8cc23f6e6aacee417173d40c6b77bf",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:31:05Z",
+   "ms": 4043,
+   "tokens_in": 4901,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 285,
+   "cost_usd": 0.025304,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "53f05feafe4f0842a4437401a1423f25bf3dccb5d99b253e96dde8b70013cea6",
+   "response_sha256": "4cfc9b2a5311da6358050c53bdc0a2c0bf1c0bfb27ddd363ae74fa222e7769e4",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:31:05Z",
+   "ms": 3578,
+   "tokens_in": 5688,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 243,
+   "cost_usd": 0.027612,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "4ec32a82807c756589bf068e2bb38427f9cc0ca2947853923f4baaa2aa1d2d70",
+   "response_sha256": "dd05ee834acf3e349c11ef0cd6b547ab59c54dc3ff7afe5f192b2d81bee708f0",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "refuter",
+   "n": 1,
+   "model": "qwen3-coder-480b-a35b-instruct-turbo",
+   "maker": "qwen",
+   "provider": "venice",
+   "licence_class": "open",
+   "started_at": "2026-12-07T02:29:50Z",
+   "ms": 85051,
+   "tokens_in": 202484,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 4349,
+   "cost_usd": 0.020586,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "bd0cf41da3a334dd346cbe41645da4733f82152881a97ee5afbbf0bb663284e7",
+   "response_sha256": "61b3f947293a6d05aac1a4e2a55e75c51087409a5a44b88a4323e99fa6d711cd",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:31:26Z",
+   "ms": 2729,
+   "tokens_in": 5484,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 252,
+   "cost_usd": 0.026976,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "d6373a6ee17a0430777203fc0b029739f7e3104e364c1d36c3ba37ee08c008b5",
+   "response_sha256": "ea424bd936e8373ace1ce940110b3ac2bc74dfc123017c1d8d8e1a9384fc9f93",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  },
+  {
+   "role": "review",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "maker": "anthropic",
+   "provider": "venice",
+   "licence_class": "anthropic-restricted",
+   "started_at": "2026-12-07T02:31:26Z",
+   "ms": 2586,
+   "tokens_in": 6219,
+   "tokens_cached": 0,
+   "tokens_cache_write": 0,
+   "tokens_out": 228,
+   "cost_usd": 0.029436,
+   "result": "ok",
+   "exit_status": "submit",
+   "reason_codes": [],
+   "prompt_sha256": "ba7b52d19be8a214f4b46d91efb94e56149a4ae8317ab4c7e78cf992f29a52d5",
+   "response_sha256": "3e6089a2fa4598b1e0c20963826dacc3797ae34e8c2ab487837b5513dedb9eff",
+   "trace_path": "traces/swarm-20261207-021049/attempts.jsonl"
+  }
+ ],
+ "lesson_ids_shown": [],
+ "group": "fresh",
+ "stopgaps": [],
+ "explanation": {
+  "bug_card": "The festivaltts4r gem has a flaw that lets someone run arbitrary commands on the computer where it is used. No fix from the maker exists yet. Community fix — not from the official maker. Tested by the swarm. Here's the proof. Not yet confirmed by the makers' tests.",
+  "rows": [
+   {
+    "who": "festivaltts4r users",
+    "fixed": false,
+    "action": "apply the fix"
+   }
+  ],
+  "headline": null
+ },
+ "at_risk": [],
+ "times": {
+  "first_seen": "2017-10-24T18:33:35.000Z",
+  "official": "2017-10-24T18:33:35.000Z",
+  "fix_ready_upstream": "2017-10-24T18:33:35.000Z",
+  "fix_ready_ours": "2026-12-07T02:33:08Z",
+  "published": null
+ },
+ "fix_status": "proven",
+ "publish": {
+  "state": "none",
+  "target": null,
+  "at": null,
+  "url": null,
+  "fix_included": false,
+  "note": null
+ },
+ "report": {
+  "state": "none",
+  "form": null,
+  "recipient_type": null,
+  "ok_clicked_at": null,
+  "ok_clicked_by": null,
+  "sent_at": null
+ },
+ "costs": {
+  "total_usd": 1.610588,
+  "total_tokens": 1377006
+ },
+ "signature": null,
+ "scope": {
+  "cwe": [
+   "CWE-77"
+  ],
+  "addressed": [
+   "CWE-77 Improper Neutralization of Special Elements used in a Command (command injection) in to_speech and to_mp3. This target covers the whole issue, not part of it: the text named by the advisory and"
+  ],
+  "fixed": "Removing shell interpretation for every caller-controlled value (text, params[:text], language, filename, and the festival/text2wave/lame overrides) in both lib/festivaltts4r/festival4r.rb and its identical extras copy, so no input reaching String.execute is parsed by /bin/sh.",
+  "not_fixed": null,
+  "by": "kimi-k3",
+  "scope": "full",
+  "why": "The advisory says attackers 'execute arbitrary commands via shell metacharacters in a string to the (1) to_speech or (2) to_mp3 method', and the target covers both methods plus every other value reaching the same popen sink."
+ },
+ "repo_state": {
+  "v": 1,
+  "stage": "pick",
+  "at": "2026-12-07T02:11:11Z",
+  "asked": "https://github.com/spejman/festivaltts4r",
+  "host": "github",
+  "host_name": "github.com",
+  "repo": "spejman/festivaltts4r",
+  "moved_from": null,
+  "archived": false,
+  "read_only": false,
+  "deleted": false,
+  "default_branch": "master",
+  "paths": [
+   "extras/festivaltts_on_rails/lib/festival4r.rb",
+   "lib/festivaltts4r/festival4r.rb"
+  ],
+  "paths_missing": [],
+  "paths_note": null,
+  "release_branch": null,
+  "checked": true,
+  "not_checked": null,
+  "maker_route": {
+   "open": true,
+   "branch": "master",
+   "reason": "spejman/festivaltts4r is live and its default branch master has the affected files"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+Loaded suite -e
+Started
+PocGhsaF7f45w9j23p22Test: 
+  test_poc_ghsa_f7f4_5w9j_23p2_2:			sh: 1: text2wave: not found
+sh: 1: lame: not found
+F
+===============================================================================
+Failure: test_poc_ghsa_f7f4_5w9j_23p2_2(PocGhsaF7f45w9j23p22Test):
+  text injection executed a shell command.
+  <false> is not true.
+/work/test/poc_ghsa_f7f4_5w9j_23p2_2_test.rb:11:in 'block in PocGhsaF7f45w9j23p22Test#test_poc_ghsa_f7f4_5w9j_23p2_2'
+      8:       m1 = File.join(dir, "m1"); m2 = File.join(dir, "m2")
+      9:       begin; "\";touch #{m1};echo \"".to_speech; rescue StandardError; end
+     10:       begin; "hi".to_mp3(File.join(dir, "o.mp3") + "; touch #{m2}"); rescue StandardError; end
+  => 11:       assert(!File.exist?(m1), "text injection executed a shell command")
+     12:       assert(!File.exist?(m2), "filename injection executed a shell command")
+     13:     end
+     14:   end
+/usr/local/lib/ruby/3.4.0/tmpdir.rb:105:in 'Dir.mktmpdir'
+/work/test/poc_ghsa_f7f4_5w9j_23p2_2_test.rb:7:in 'PocGhsaF7f45w9j23p22Test#test_poc_ghsa_f7f4_5w9j_23p2_2'
+===============================================================================
+: (0.074157)
+
+Finished in 0.074863913 seconds.
+-------------------------------------------------------------------------------
+1 tests, 1 assertions, 1 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+13.36 tests/s, 13.36 assertions/s
+
+exit=1

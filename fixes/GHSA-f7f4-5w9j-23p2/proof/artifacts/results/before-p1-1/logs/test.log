@@ -1,0 +1,28 @@
+Loaded suite -e
+Started
+PocGhsaF7f45w9j23p2Test: 
+  test_poc_ghsa_f7f4_5w9j_23p2:				F
+===============================================================================
+Failure: test_poc_ghsa_f7f4_5w9j_23p2(PocGhsaF7f45w9j23p2Test):
+  shell metacharacters in the spoken text were executed as commands.
+  <false> expected but was
+  <true>
+/work/test/poc_ghsa_f7f4_5w9j_23p2_test.rb:21:in 'PocGhsaF7f45w9j23p2Test#test_poc_ghsa_f7f4_5w9j_23p2'
+     18:       # as long as the injected command never ran.
+     19:     end
+     20: 
+  => 21:     assert_false File.exist?(sentinel),
+     22:       'shell metacharacters in the spoken text were executed as commands'
+     23:   ensure
+     24:     File.delete(sentinel) if sentinel && File.exist?(sentinel)
+===============================================================================
+: (0.045215)
+
+Finished in 0.046032973 seconds.
+-------------------------------------------------------------------------------
+1 tests, 1 assertions, 1 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+21.72 tests/s, 21.72 assertions/s
+
+exit=1

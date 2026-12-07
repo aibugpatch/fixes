@@ -1,0 +1,83 @@
+{
+ "apply_exit": 0,
+ "arch": "amd64",
+ "build_exit": 0,
+ "build_skipped": false,
+ "disk_watch": {
+  "absent": 0,
+  "final_mb": 0.1,
+  "hit": false,
+  "limit_mb": 4096,
+  "peak_mb": 0.1,
+  "readings": 1,
+  "unreadable": 0
+ },
+ "ended_at": "2026-12-07T02:15:38Z",
+ "exit_code": 1,
+ "files": {
+  "logs/apply.log": "3c696c094e2a1323fa00cf0974a861af0cd6824b1672248c1d12791a70a61e4e",
+  "logs/build.log": "3c696c094e2a1323fa00cf0974a861af0cd6824b1672248c1d12791a70a61e4e",
+  "logs/test.log": "727a76d4bb93eda337a87057f124fa45b392eaa01ef9c2a635106d1770aae8ab",
+  "report/.bp-results/junit.xml": "d3ca8bb5bb436d187ee9bb5f364204b550658757f67fdae97d93afd680f8f7c0"
+ },
+ "files_refused": [],
+ "firewall": {
+  "closed": true,
+  "marker": "/run/bp-box/firewall-closed",
+  "required": true
+ },
+ "hash_prev": "244b98b8379e262f4ed3c3cade44442ae85ea13506c7aeae3a797e1168c2f0da",
+ "image_id": "sha256:d8b2d21b9775dc2cff1b3f6f747f08d991ceabb932f980d525fec9456890ca0b",
+ "job": "live-rubygems-af910dea",
+ "key": "e1cad5945a6f5e5e681030e39c18c0b3936410e96a4b2e45eae752319bfbe8fc",
+ "label_only": false,
+ "limit_hit": null,
+ "limits": {
+  "cpus": 2,
+  "mem_mb": 4096,
+  "pids": 2048,
+  "scratch_mb": 4096,
+  "setup_minutes": 30,
+  "suite_minutes": 30
+ },
+ "limits_capped": [],
+ "phase_seconds": {
+  "apply": 0.1,
+  "build": 0.06,
+  "test": 0.85
+ },
+ "phases": {
+  "apply": {
+   "exit": 0,
+   "timed_out": false
+  },
+  "build": {
+   "exit": 0,
+   "timed_out": false
+  },
+  "test": {
+   "exit": 1,
+   "timed_out": false
+  }
+ },
+ "report_bytes": 226,
+ "report_cap_mb": 4096,
+ "report_missing": [],
+ "report_paths": {
+  "report/.bp-results/junit.xml": ".bp-results/junit.xml"
+ },
+ "report_refused": [],
+ "run": "before-p1-2",
+ "runsc_version": "release-20261109.0",
+ "runtime": "runsc",
+ "seconds": 2.15,
+ "seq": 32,
+ "source_overlay": false,
+ "source_sha256": "c9d4ff4624ed7e967372ec5bc5f814db759bd0a805f164cd86812c6f10d620cb",
+ "spec_sha256": "3f2f9d3924fd4a54a100b49624f35a54aed410a8194bf3ac8217226993c8b37a",
+ "started_at": "2026-12-07T02:15:36Z",
+ "test_exit": 1,
+ "timed_out": false,
+ "user": "65534:65534",
+ "v": 1
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="test-unit">
+<testcase classname="BpAttackV1Test" name="test_params_text_to_mp3_injection" time="0.018080"></testcase>
+<testcase classname="BpAttackV2Test" name="test_params_language_to_speech_injection" time="0.000433"></testcase>
+<testcase classname="BpAttackV3Test" name="test_filename_to_mp3_injection" time="0.001641"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_string_execute" time="0.012177"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_mp3" time="0.013086"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_mp3_really_creates_a_file" time="0.007746"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_speech" time="0.019765"></testcase>
+<testcase classname="PocGhsaF7f45w9j23p22Test" name="test_poc_ghsa_f7f4_5w9j_23p2_2" time="0.003852"></testcase>
+<testcase classname="PocGhsaF7f45w9j23p2Test" name="test_poc_ghsa_f7f4_5w9j_23p2" time="0.001509"></testcase>
+</testsuite></testsuites>

@@ -1,0 +1,28 @@
+Loaded suite -e
+Started
+BpAttackV2Test: 
+  test_params_language_to_speech_injection:		F
+===============================================================================
+Failure: test_params_language_to_speech_injection(BpAttackV2Test):
+  shell metacharacters in the :language param of to_speech were executed.
+  <false> expected but was
+  <true>
+/work/test/bp_attack_v_2_test.rb:23:in 'BpAttackV2Test#test_params_language_to_speech_injection'
+     20:       # Fixed code may raise – that is fine.
+     21:     end
+     22: 
+  => 23:     assert_false File.exist?(sentinel),
+     24:       'shell metacharacters in the :language param of to_speech were executed'
+     25:   ensure
+     26:     File.delete(sentinel) if sentinel && File.exist?(sentinel)
+===============================================================================
+: (0.041452)
+
+Finished in 0.042103405 seconds.
+-------------------------------------------------------------------------------
+1 tests, 1 assertions, 1 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+23.75 tests/s, 23.75 assertions/s
+
+exit=1

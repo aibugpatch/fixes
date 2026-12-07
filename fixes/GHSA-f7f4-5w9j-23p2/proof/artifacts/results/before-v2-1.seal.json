@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "kind": "bp-box-arrival-seal",
+ "job": "live-rubygems-af910dea",
+ "step": "before-v2-1",
+ "result_path": "out/before-v2-1/result.json",
+ "result_sha256": "b08126f20e60ae8619a54f2c350b99b260449b765165e9c7258b883161326d86",
+ "hash_prev": "388a68d98b7dc9237e26aaeaa7e14be1de8908946eb2b07071e5600cda34badf",
+ "box_host_key_sha256": "SHA256:1eOfiV52YICBvppE80G67hTMnnY8OsbwO1j2o0VIYR0",
+ "signed_by": "small-server",
+ "signed_at": "2026-12-07T02:20:29.816Z",
+ "alg": "ed25519",
+ "key_fingerprint": "53597026ecb8b71e22ad70ea6b5085a4779cb5085301cc9a51c655e15ac1e0df",
+ "sig_b64": "w3hhCohb3RxnnjJijrPAijDGsBg6ess+fwu/RCar7PmbTBxwQxmUkt5kQ2s1Mk3yJ1EKjHikTkL/FFhZRN6KBA=="
+}

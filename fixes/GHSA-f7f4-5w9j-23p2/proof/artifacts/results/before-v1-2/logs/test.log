@@ -1,0 +1,28 @@
+Loaded suite -e
+Started
+BpAttackV1Test: 
+  test_params_text_to_mp3_injection:			F
+===============================================================================
+Failure: test_params_text_to_mp3_injection(BpAttackV1Test):
+  shell metacharacters in the :text param of to_mp3 were executed.
+  <false> expected but was
+  <true>
+/work/test/bp_attack_v_1_test.rb:26:in 'BpAttackV1Test#test_params_text_to_mp3_injection'
+     23:       # Fixed code may raise – that is fine.
+     24:     end
+     25: 
+  => 26:     assert_false File.exist?(sentinel),
+     27:       'shell metacharacters in the :text param of to_mp3 were executed'
+     28:   ensure
+     29:     File.delete(sentinel) if sentinel && File.exist?(sentinel)
+===============================================================================
+: (0.040167)
+
+Finished in 0.040776345 seconds.
+-------------------------------------------------------------------------------
+1 tests, 1 assertions, 1 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+24.52 tests/s, 24.52 assertions/s
+
+exit=1

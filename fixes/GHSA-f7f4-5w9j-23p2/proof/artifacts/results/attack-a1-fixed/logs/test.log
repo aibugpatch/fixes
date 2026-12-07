@@ -1,0 +1,14 @@
+Loaded suite -e
+Started
+TestBpAttackB2Inject: 
+  test_b2_to_mp3_text_injection:			.: (0.019981)
+  test_b2_to_speech_text_injection:			.: (0.009444)
+
+Finished in 0.030929959 seconds.
+-------------------------------------------------------------------------------
+2 tests, 2 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+64.66 tests/s, 64.66 assertions/s
+
+exit=0

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="test-unit">
+<testcase classname="Festivaltts4rTest" name="test_string_execute" time="0.029751"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_mp3" time="0.063708"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_mp3_really_creates_a_file" time="0.005937"></testcase>
+<testcase classname="Festivaltts4rTest" name="test_to_speech" time="0.065871"></testcase>
+</testsuite></testsuites>

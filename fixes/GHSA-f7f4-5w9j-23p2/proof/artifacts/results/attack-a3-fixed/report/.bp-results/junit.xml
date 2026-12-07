@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="test-unit">
+<testcase classname="TestBpAttackB4OriginalVulnerability" name="test_bp_attack_b4_mp3_method_also_protected" time="0.009680"></testcase>
+<testcase classname="TestBpAttackB4OriginalVulnerability" name="test_bp_attack_b4_original_vulnerability_fixed" time="0.001328"></testcase>
+</testsuite></testsuites>
