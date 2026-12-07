@@ -1,0 +1,730 @@
+{"Time":"2026-12-07T04:30:25.201212713Z","Action":"start","Package":"github.com/uber/kraken/agent"}
+{"Time":"2026-12-07T04:30:25.201502936Z","Action":"output","Package":"github.com/uber/kraken/agent","Output":"?   \tgithub.com/uber/kraken/agent\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:25.201569349Z","Action":"skip","Package":"github.com/uber/kraken/agent","Elapsed":0}
+{"Time":"2026-12-07T04:30:26.310791958Z","Action":"start","Package":"github.com/uber/kraken/agent/agentclient"}
+{"Time":"2026-12-07T04:30:26.325243174Z","Action":"output","Package":"github.com/uber/kraken/agent/agentclient","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:26.32549997Z","Action":"output","Package":"github.com/uber/kraken/agent/agentclient","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:26.326587896Z","Action":"output","Package":"github.com/uber/kraken/agent/agentclient","Output":"ok  \tgithub.com/uber/kraken/agent/agentclient\t0.015s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:26.326715534Z","Action":"pass","Package":"github.com/uber/kraken/agent/agentclient","Elapsed":0.016}
+{"Time":"2026-12-07T04:30:30.09123713Z","Action":"start","Package":"github.com/uber/kraken/agent/agentserver"}
+{"Time":"2026-12-07T04:30:30.126765524Z","Action":"output","Package":"github.com/uber/kraken/agent/agentserver","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:30.126966241Z","Action":"output","Package":"github.com/uber/kraken/agent/agentserver","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:30.127208445Z","Action":"output","Package":"github.com/uber/kraken/agent/agentserver","Output":"ok  \tgithub.com/uber/kraken/agent/agentserver\t0.036s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:30.12724569Z","Action":"pass","Package":"github.com/uber/kraken/agent/agentserver","Elapsed":0.036}
+{"Time":"2026-12-07T04:30:31.858418427Z","Action":"start","Package":"github.com/uber/kraken/agent/cmd"}
+{"Time":"2026-12-07T04:30:31.897601754Z","Action":"output","Package":"github.com/uber/kraken/agent/cmd","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:31.897766306Z","Action":"output","Package":"github.com/uber/kraken/agent/cmd","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:31.900257299Z","Action":"output","Package":"github.com/uber/kraken/agent/cmd","Output":"ok  \tgithub.com/uber/kraken/agent/cmd\t0.042s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:31.900361963Z","Action":"pass","Package":"github.com/uber/kraken/agent/cmd","Elapsed":0.042}
+{"Time":"2026-12-07T04:30:31.910154517Z","Action":"start","Package":"github.com/uber/kraken/build-index"}
+{"Time":"2026-12-07T04:30:31.910219241Z","Action":"output","Package":"github.com/uber/kraken/build-index","Output":"?   \tgithub.com/uber/kraken/build-index\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:31.910257559Z","Action":"skip","Package":"github.com/uber/kraken/build-index","Elapsed":0}
+{"Time":"2026-12-07T04:30:31.910285769Z","Action":"start","Package":"github.com/uber/kraken/build-index/cmd"}
+{"Time":"2026-12-07T04:30:31.910304417Z","Action":"output","Package":"github.com/uber/kraken/build-index/cmd","Output":"?   \tgithub.com/uber/kraken/build-index/cmd\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:31.910322499Z","Action":"skip","Package":"github.com/uber/kraken/build-index/cmd","Elapsed":0}
+{"Time":"2026-12-07T04:30:31.910400158Z","Action":"start","Package":"github.com/uber/kraken/build-index/tagclient"}
+{"Time":"2026-12-07T04:30:31.910431967Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagclient","Output":"?   \tgithub.com/uber/kraken/build-index/tagclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:31.910453118Z","Action":"skip","Package":"github.com/uber/kraken/build-index/tagclient","Elapsed":0}
+{"Time":"2026-12-07T04:30:31.910481101Z","Action":"start","Package":"github.com/uber/kraken/build-index/tagmodels"}
+{"Time":"2026-12-07T04:30:31.910510117Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagmodels","Output":"?   \tgithub.com/uber/kraken/build-index/tagmodels\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:31.910541939Z","Action":"skip","Package":"github.com/uber/kraken/build-index/tagmodels","Elapsed":0}
+{"Time":"2026-12-07T04:30:33.979090072Z","Action":"start","Package":"github.com/uber/kraken/build-index/tagserver"}
+{"Time":"2026-12-07T04:30:34.012260073Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagserver","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:34.013744416Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagserver","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:34.015473609Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagserver","Output":"ok  \tgithub.com/uber/kraken/build-index/tagserver\t0.036s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:34.015622824Z","Action":"pass","Package":"github.com/uber/kraken/build-index/tagserver","Elapsed":0.037}
+{"Time":"2026-12-07T04:30:34.903369491Z","Action":"start","Package":"github.com/uber/kraken/build-index/tagstore"}
+{"Time":"2026-12-07T04:30:34.920553801Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagstore","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:34.920845985Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagstore","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:34.922231095Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagstore","Output":"ok  \tgithub.com/uber/kraken/build-index/tagstore\t0.019s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:34.922346573Z","Action":"pass","Package":"github.com/uber/kraken/build-index/tagstore","Elapsed":0.019}
+{"Time":"2026-12-07T04:30:35.299220299Z","Action":"start","Package":"github.com/uber/kraken/build-index/tagtype"}
+{"Time":"2026-12-07T04:30:35.325851748Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagtype","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:35.325966361Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagtype","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:35.328708201Z","Action":"output","Package":"github.com/uber/kraken/build-index/tagtype","Output":"ok  \tgithub.com/uber/kraken/build-index/tagtype\t0.029s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:35.32878186Z","Action":"pass","Package":"github.com/uber/kraken/build-index/tagtype","Elapsed":0.03}
+{"Time":"2026-12-07T04:30:35.808880681Z","Action":"start","Package":"github.com/uber/kraken/core"}
+{"Time":"2026-12-07T04:30:35.824648581Z","Action":"output","Package":"github.com/uber/kraken/core","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:35.825289895Z","Action":"output","Package":"github.com/uber/kraken/core","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:35.826582979Z","Action":"output","Package":"github.com/uber/kraken/core","Output":"ok  \tgithub.com/uber/kraken/core\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:35.82663071Z","Action":"pass","Package":"github.com/uber/kraken/core","Elapsed":0.018}
+{"Time":"2026-12-07T04:30:35.829176955Z","Action":"start","Package":"github.com/uber/kraken/gen/go/proto/p2p"}
+{"Time":"2026-12-07T04:30:35.829263103Z","Action":"output","Package":"github.com/uber/kraken/gen/go/proto/p2p","Output":"?   \tgithub.com/uber/kraken/gen/go/proto/p2p\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:35.829362605Z","Action":"skip","Package":"github.com/uber/kraken/gen/go/proto/p2p","Elapsed":0}
+{"Time":"2026-12-07T04:30:36.516107619Z","Action":"start","Package":"github.com/uber/kraken/lib/backend"}
+{"Time":"2026-12-07T04:30:36.56573399Z","Action":"output","Package":"github.com/uber/kraken/lib/backend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:36.565903623Z","Action":"output","Package":"github.com/uber/kraken/lib/backend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:36.567948067Z","Action":"output","Package":"github.com/uber/kraken/lib/backend","Output":"ok  \tgithub.com/uber/kraken/lib/backend\t0.052s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:36.568095252Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend","Elapsed":0.052}
+{"Time":"2026-12-07T04:30:36.571434723Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/backenderrors"}
+{"Time":"2026-12-07T04:30:36.571481772Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/backenderrors","Output":"?   \tgithub.com/uber/kraken/lib/backend/backenderrors\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:36.571500554Z","Action":"skip","Package":"github.com/uber/kraken/lib/backend/backenderrors","Elapsed":0}
+{"Time":"2026-12-07T04:30:37.720803605Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/gcsbackend"}
+{"Time":"2026-12-07T04:30:37.781132128Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/gcsbackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:37.781243078Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/gcsbackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:37.784431563Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/gcsbackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/gcsbackend\t0.063s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:37.784513688Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/gcsbackend","Elapsed":0.064}
+{"Time":"2026-12-07T04:30:37.792439113Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/hdfsbackend"}
+{"Time":"2026-12-07T04:30:37.857001942Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:37.857187327Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:37.859637333Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/hdfsbackend\t0.067s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:37.859732453Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/hdfsbackend","Elapsed":0.067}
+{"Time":"2026-12-07T04:30:38.800901232Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/hdfsbackend/webhdfs"}
+{"Time":"2026-12-07T04:30:38.817597459Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend/webhdfs","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:38.817730052Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend/webhdfs","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:38.835642142Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/hdfsbackend/webhdfs","Output":"ok  \tgithub.com/uber/kraken/lib/backend/hdfsbackend/webhdfs\t0.035s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:38.835831333Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/hdfsbackend/webhdfs","Elapsed":0.035}
+{"Time":"2026-12-07T04:30:39.008778631Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/httpbackend"}
+{"Time":"2026-12-07T04:30:39.067873354Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/httpbackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:39.067980466Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/httpbackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:39.070485787Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/httpbackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/httpbackend\t0.062s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:39.070600676Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/httpbackend","Elapsed":0.062}
+{"Time":"2026-12-07T04:30:39.796572241Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/namepath"}
+{"Time":"2026-12-07T04:30:39.819963284Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/namepath","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:39.820138435Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/namepath","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:39.820414487Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/namepath","Output":"ok  \tgithub.com/uber/kraken/lib/backend/namepath\t0.024s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:39.82048082Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/namepath","Elapsed":0.024}
+{"Time":"2026-12-07T04:30:40.797458135Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/registrybackend"}
+{"Time":"2026-12-07T04:30:40.82494982Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/registrybackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:40.825127731Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/registrybackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:40.827191702Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/registrybackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/registrybackend\t0.030s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:40.827418072Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/registrybackend","Elapsed":0.03}
+{"Time":"2026-12-07T04:30:40.858566419Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/registrybackend/security"}
+{"Time":"2026-12-07T04:30:40.858648083Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/registrybackend/security","Output":"?   \tgithub.com/uber/kraken/lib/backend/registrybackend/security\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:40.858691781Z","Action":"skip","Package":"github.com/uber/kraken/lib/backend/registrybackend/security","Elapsed":0}
+{"Time":"2026-12-07T04:30:41.083484767Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/s3backend"}
+{"Time":"2026-12-07T04:30:41.108607356Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/s3backend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:41.108740841Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/s3backend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:41.11198848Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/s3backend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/s3backend\t0.028s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:41.112074256Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/s3backend","Elapsed":0.029}
+{"Time":"2026-12-07T04:30:44.989026469Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/shadowbackend"}
+{"Time":"2026-12-07T04:30:45.019054508Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/shadowbackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:45.019230908Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/shadowbackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:45.020881364Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/shadowbackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/shadowbackend\t0.032s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:45.020985111Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/shadowbackend","Elapsed":0.032}
+{"Time":"2026-12-07T04:30:45.026749572Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/sqlbackend"}
+{"Time":"2026-12-07T04:30:45.074240789Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:45.074421497Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:45.07454569Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend","Output":"ok  \tgithub.com/uber/kraken/lib/backend/sqlbackend\t0.048s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:45.074575439Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/sqlbackend","Elapsed":0.048}
+{"Time":"2026-12-07T04:30:47.453938849Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/sqlbackend/benchmark"}
+{"Time":"2026-12-07T04:30:47.487322255Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend/benchmark","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:47.48830764Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend/benchmark","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:47.489530111Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/sqlbackend/benchmark","Output":"ok  \tgithub.com/uber/kraken/lib/backend/sqlbackend/benchmark\t0.035s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:47.489582997Z","Action":"pass","Package":"github.com/uber/kraken/lib/backend/sqlbackend/benchmark","Elapsed":0.036}
+{"Time":"2026-12-07T04:30:47.494286933Z","Action":"start","Package":"github.com/uber/kraken/lib/backend/testfs"}
+{"Time":"2026-12-07T04:30:47.556845608Z","Action":"run","Package":"github.com/uber/kraken/lib/backend/testfs","Test":"TestBPAttackV3PrefixedColonTraversal"}
+{"Time":"2026-12-07T04:30:47.557018709Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/testfs","Test":"TestBPAttackV3PrefixedColonTraversal","Output":"=== RUN   TestBPAttackV3PrefixedColonTraversal\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:47.560967342Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/testfs","Test":"TestBPAttackV3PrefixedColonTraversal","Output":"    bp_attack_v_3_test.go:58: arbitrary file read via prefixed ':' traversal \"safe:..:..:..:work:.bp-tmp:TestBPAttackV3PrefixedColonTraversal1433827062:001:bp_v3_secret.txt\": leaked /work/.bp-tmp/TestBPAttackV3PrefixedColonTraversal1433827062/001/bp_v3_secret.txt\n","OutputType":"error"}
+{"Time":"2026-12-07T04:30:47.562079763Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/testfs","Test":"TestBPAttackV3PrefixedColonTraversal","Output":"--- FAIL: TestBPAttackV3PrefixedColonTraversal (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:47.562132978Z","Action":"fail","Package":"github.com/uber/kraken/lib/backend/testfs","Test":"TestBPAttackV3PrefixedColonTraversal","Elapsed":0.01}
+{"Time":"2026-12-07T04:30:47.562189737Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/testfs","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:47.564315151Z","Action":"output","Package":"github.com/uber/kraken/lib/backend/testfs","Output":"FAIL\tgithub.com/uber/kraken/lib/backend/testfs\t0.070s\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:47.564443402Z","Action":"fail","Package":"github.com/uber/kraken/lib/backend/testfs","Elapsed":0.07}
+{"Time":"2026-12-07T04:30:48.085075107Z","Action":"start","Package":"github.com/uber/kraken/lib/blobrefresh"}
+{"Time":"2026-12-07T04:30:48.100924012Z","Action":"output","Package":"github.com/uber/kraken/lib/blobrefresh","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:48.101511547Z","Action":"output","Package":"github.com/uber/kraken/lib/blobrefresh","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:48.101622757Z","Action":"output","Package":"github.com/uber/kraken/lib/blobrefresh","Output":"ok  \tgithub.com/uber/kraken/lib/blobrefresh\t0.016s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:48.101676048Z","Action":"pass","Package":"github.com/uber/kraken/lib/blobrefresh","Elapsed":0.017}
+{"Time":"2026-12-07T04:30:48.104246764Z","Action":"start","Package":"github.com/uber/kraken/lib/containerruntime"}
+{"Time":"2026-12-07T04:30:48.104308256Z","Action":"output","Package":"github.com/uber/kraken/lib/containerruntime","Output":"?   \tgithub.com/uber/kraken/lib/containerruntime\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:48.104380431Z","Action":"skip","Package":"github.com/uber/kraken/lib/containerruntime","Elapsed":0}
+{"Time":"2026-12-07T04:30:48.104422807Z","Action":"start","Package":"github.com/uber/kraken/lib/containerruntime/containerd"}
+{"Time":"2026-12-07T04:30:48.104461435Z","Action":"output","Package":"github.com/uber/kraken/lib/containerruntime/containerd","Output":"?   \tgithub.com/uber/kraken/lib/containerruntime/containerd\t[no test files]\n"}
+{"Time":"2026-12-07T04:30:48.104496968Z","Action":"skip","Package":"github.com/uber/kraken/lib/containerruntime/containerd","Elapsed":0}
+{"Time":"2026-12-07T04:30:48.691620005Z","Action":"start","Package":"github.com/uber/kraken/lib/containerruntime/dockerdaemon"}
+{"Time":"2026-12-07T04:30:48.706924997Z","Action":"output","Package":"github.com/uber/kraken/lib/containerruntime/dockerdaemon","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:48.707058989Z","Action":"output","Package":"github.com/uber/kraken/lib/containerruntime/dockerdaemon","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:48.707163775Z","Action":"output","Package":"github.com/uber/kraken/lib/containerruntime/dockerdaemon","Output":"ok  \tgithub.com/uber/kraken/lib/containerruntime/dockerdaemon\t0.015s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:48.707192836Z","Action":"pass","Package":"github.com/uber/kraken/lib/containerruntime/dockerdaemon","Elapsed":0.016}
+{"Time":"2026-12-07T04:30:50.062467007Z","Action":"start","Package":"github.com/uber/kraken/lib/dockerregistry"}
+{"Time":"2026-12-07T04:30:50.118250853Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent"}
+{"Time":"2026-12-07T04:30:50.118415437Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"=== RUN   TestStorageDriverGetContent\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.119846336Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"2026-12-07T04:30:50.118Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload971135102}\n"}
+{"Time":"2026-12-07T04:30:50.119926272Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"2026-12-07T04:30:50.119Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload971135102}\n"}
+{"Time":"2026-12-07T04:30:50.119979564Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"2026-12-07T04:30:50.119Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache4191646829}\n"}
+{"Time":"2026-12-07T04:30:50.120203747Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"2026-12-07T04:30:50.119Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache4191646829}\n"}
+{"Time":"2026-12-07T04:30:50.133118473Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link"}
+{"Time":"2026-12-07T04:30:50.133175123Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.133446687Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.13354931Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.133592656Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat"}
+{"Time":"2026-12-07T04:30:50.1336823Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.133984006Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.134020932Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/startedat","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.134055053Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129"}
+{"Time":"2026-12-07T04:30:50.134072837Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129","Output":"=== RUN   TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.13485545Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129","Output":"--- PASS: TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.13492101Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_localstore/_uploads/cae24959-164e-423f-baf9-f17bd2d166ad/hashstates/sha256/1928129","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.1351259Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link"}
+{"Time":"2026-12-07T04:30:50.13514486Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.135266718Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.135293149Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/tags/latest/current/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.135376809Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link"}
+{"Time":"2026-12-07T04:30:50.135404034Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.135942888Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.136121466Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/591a2e2808731c87eb4755ef979142b6f968da40e88ed0b6b526fcefb8e1123f/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.151992772Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data"}
+{"Time":"2026-12-07T04:30:50.152049434Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.152641428Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.152690906Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/fd/fd8a7b4f7bb9cac9931bec0c50f6224e5cdfad77eea1dca3331c5c89421e29b1/data","Elapsed":0.02}
+{"Time":"2026-12-07T04:30:50.152710749Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data"}
+{"Time":"2026-12-07T04:30:50.152734417Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data","Output":"=== RUN   TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.153099261Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data","Output":"--- PASS: TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.153195325Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/8f/8fb44543d450272625770053aca2a5a1938c2e2bb9be84f049512b786c0d4972/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.155797437Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Output":"--- PASS: TestStorageDriverGetContent (0.04s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.155834769Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverGetContent","Elapsed":0.04}
+{"Time":"2026-12-07T04:30:50.155869543Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader"}
+{"Time":"2026-12-07T04:30:50.155898012Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"=== RUN   TestStorageDriverReader\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.156251191Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"2026-12-07T04:30:50.156Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload2736423612}\n"}
+{"Time":"2026-12-07T04:30:50.156275311Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"2026-12-07T04:30:50.156Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload2736423612}\n"}
+{"Time":"2026-12-07T04:30:50.156316962Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"2026-12-07T04:30:50.156Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache1073738931}\n"}
+{"Time":"2026-12-07T04:30:50.156378007Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"2026-12-07T04:30:50.156Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache1073738931}\n"}
+{"Time":"2026-12-07T04:30:50.164083531Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data"}
+{"Time":"2026-12-07T04:30:50.164251651Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data","Output":"=== RUN   TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.164446758Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data","Output":"--- PASS: TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.164478502Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/2d6f0381-5364-4683-8e38-56af08950e76/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.164645829Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data"}
+{"Time":"2026-12-07T04:30:50.164675676Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data","Output":"=== RUN   TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.165017106Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data","Output":"--- PASS: TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.165128475Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/3e/3e81fbbad24cc04686ca3c8f64acf39f1a835ecf1a07ecd1fc5aee6852d81fed/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.165165623Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data"}
+{"Time":"2026-12-07T04:30:50.165206228Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data","Output":"=== RUN   TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.165578703Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data","Output":"--- PASS: TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.165624204Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/c1/c1cb2197e24f1cedb2ff45a9f6eb5bbefce756d95b29d2b540e395eb39541263/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.168022865Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Output":"--- PASS: TestStorageDriverReader (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.168067745Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverReader","Elapsed":0.01}
+{"Time":"2026-12-07T04:30:50.168102181Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent"}
+{"Time":"2026-12-07T04:30:50.168127001Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"=== RUN   TestStorageDriverPutContent\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.168448123Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"2026-12-07T04:30:50.168Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload1719019675}\n"}
+{"Time":"2026-12-07T04:30:50.168507131Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"2026-12-07T04:30:50.168Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload1719019675}\n"}
+{"Time":"2026-12-07T04:30:50.168553601Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"2026-12-07T04:30:50.168Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache453529436}\n"}
+{"Time":"2026-12-07T04:30:50.168600639Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"2026-12-07T04:30:50.168Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache453529436}\n"}
+{"Time":"2026-12-07T04:30:50.176516905Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat"}
+{"Time":"2026-12-07T04:30:50.176588695Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.177302391Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.177403327Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3165604113283281560/startedat","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.17746515Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129"}
+{"Time":"2026-12-07T04:30:50.177487269Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129","Output":"=== RUN   TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.178384234Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129","Output":"--- PASS: TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.178426703Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_localstore/_uploads/8648f349-2e7e-43ba-937c-19ee7ee326d5/hashstates/sha256/1928129","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.178480161Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link"}
+{"Time":"2026-12-07T04:30:50.178519449Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.178703716Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.178737852Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.178786396Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data"}
+{"Time":"2026-12-07T04:30:50.178813895Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181292369Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181321007Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ec/ecd0c89e050de56f602dcd0b8350afc090f432ad48db8c69a625280bf286d4a5/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.181367093Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link"}
+{"Time":"2026-12-07T04:30:50.181385262Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181536484Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181567321Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/revisions/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.181616265Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link"}
+{"Time":"2026-12-07T04:30:50.181633476Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181851747Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.181873955Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/index/sha256/96da2b64c223cdcca0d2a9ad8294c27cbc05ef053ab3fc73cbf5ba6b0001daf7/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.181898473Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link"}
+{"Time":"2026-12-07T04:30:50.181912558Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link","Output":"=== RUN   TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.182074698Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link","Output":"--- PASS: TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.182092477Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3165604113283281560/_manifests/tags/tag-3165604113283281560/current/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.184878528Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Output":"--- PASS: TestStorageDriverPutContent (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.184995477Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverPutContent","Elapsed":0.02}
+{"Time":"2026-12-07T04:30:50.185119642Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter"}
+{"Time":"2026-12-07T04:30:50.185140053Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"=== RUN   TestStorageDriverWriter\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.185269042Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"2026-12-07T04:30:50.185Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload3051817623}\n"}
+{"Time":"2026-12-07T04:30:50.185320021Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"2026-12-07T04:30:50.185Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload3051817623}\n"}
+{"Time":"2026-12-07T04:30:50.185419979Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"2026-12-07T04:30:50.185Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache2248752718}\n"}
+{"Time":"2026-12-07T04:30:50.185451946Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"2026-12-07T04:30:50.185Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache2248752718}\n"}
+{"Time":"2026-12-07T04:30:50.19442133Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data"}
+{"Time":"2026-12-07T04:30:50.194456934Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data","Output":"=== RUN   TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.195806154Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data","Output":"--- PASS: TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.196387723Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/8c21e822-a539-435c-a4ab-760efc1541fb/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.19690865Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data"}
+{"Time":"2026-12-07T04:30:50.197225203Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data","Output":"=== RUN   TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.197475607Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data","Output":"--- PASS: TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.197511887Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/1b2517eb-e632-45aa-8e0d-596ab3219335/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.197531177Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data"}
+{"Time":"2026-12-07T04:30:50.197566248Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data","Output":"=== RUN   TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.197954171Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data","Output":"--- PASS: TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.19815347Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/a0/a032619f5c795af9f1f888285bd3d1b22cbb1746a7da4230ebe8cd7ea187dad8/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.201184772Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Output":"--- PASS: TestStorageDriverWriter (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.201241065Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverWriter","Elapsed":0.02}
+{"Time":"2026-12-07T04:30:50.20126562Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat"}
+{"Time":"2026-12-07T04:30:50.201281505Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"=== RUN   TestStorageDriverStat\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.201513348Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"2026-12-07T04:30:50.201Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload2840146185}\n"}
+{"Time":"2026-12-07T04:30:50.201587086Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"2026-12-07T04:30:50.201Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload2840146185}\n"}
+{"Time":"2026-12-07T04:30:50.201647613Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"2026-12-07T04:30:50.201Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache327826836}\n"}
+{"Time":"2026-12-07T04:30:50.201700176Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"2026-12-07T04:30:50.201Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache327826836}\n"}
+{"Time":"2026-12-07T04:30:50.207975769Z","Action":"start","Package":"github.com/uber/kraken/lib/dockerregistry/transfer"}
+{"Time":"2026-12-07T04:30:50.252596847Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data"}
+{"Time":"2026-12-07T04:30:50.252708887Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data","Output":"=== RUN   TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.253228652Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data","Output":"--- PASS: TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.253360823Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7c/7cda30e8ac5bda0d059bbfbc9cec4eb8666a99a7837c8a62f28cb3c6b6f9f518/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.253410566Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data"}
+{"Time":"2026-12-07T04:30:50.253441465Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data","Output":"=== RUN   TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.253740346Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data","Output":"--- PASS: TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.253777129Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a2c4c936-615c-43e9-92ab-2a888971c648/data","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.254235491Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link"}
+{"Time":"2026-12-07T04:30:50.254280594Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link","Output":"=== RUN   TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.254341879Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link","Output":"--- PASS: TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.254389235Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/jbcz/_manifests/tags/uTfN/current/link","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.256910952Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Output":"--- PASS: TestStorageDriverStat (0.06s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.256960673Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverStat","Elapsed":0.06}
+{"Time":"2026-12-07T04:30:50.257076018Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList"}
+{"Time":"2026-12-07T04:30:50.257183373Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"=== RUN   TestStorageDriverList\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.257598096Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"2026-12-07T04:30:50.257Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/upload4255324048}\n"}
+{"Time":"2026-12-07T04:30:50.257630882Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"2026-12-07T04:30:50.257Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/upload4255324048}\n"}
+{"Time":"2026-12-07T04:30:50.257655907Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"2026-12-07T04:30:50.257Z\twarn\tstore/cleanup.go:93\tTTL disabled for {/tmp/cache650548719}\n"}
+{"Time":"2026-12-07T04:30:50.257678179Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"2026-12-07T04:30:50.257Z\twarn\tstore/cleanup.go:97\tAggressive cleanup disabled for {/tmp/cache650548719}\n"}
+{"Time":"2026-12-07T04:30:50.265482532Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129"}
+{"Time":"2026-12-07T04:30:50.265549198Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129","Output":"=== RUN   TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.265785352Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129","Output":"--- PASS: TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.265865857Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_localstore/_uploads/3c2f45e9-6ee7-43c8-9fd4-558e85681b9b/hashstates/sha256/1928129","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.265898519Z","Action":"run","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags"}
+{"Time":"2026-12-07T04:30:50.265930953Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags","Output":"=== RUN   TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.266099332Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags","Output":"--- PASS: TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.266238752Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList/List_/docker/registry/v2/repositories/alpine/_manifests/tags","Elapsed":0}
+{"Time":"2026-12-07T04:30:50.267854301Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Output":"--- PASS: TestStorageDriverList (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.269231287Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Test":"TestStorageDriverList","Elapsed":0.01}
+{"Time":"2026-12-07T04:30:50.269279776Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.272983661Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry","Output":"ok  \tgithub.com/uber/kraken/lib/dockerregistry\t0.210s\n"}
+{"Time":"2026-12-07T04:30:50.273109419Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry","Elapsed":0.211}
+{"Time":"2026-12-07T04:30:50.285760631Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry/transfer","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:50.285849266Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry/transfer","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:50.289475179Z","Action":"output","Package":"github.com/uber/kraken/lib/dockerregistry/transfer","Output":"ok  \tgithub.com/uber/kraken/lib/dockerregistry/transfer\t0.081s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:50.289572796Z","Action":"pass","Package":"github.com/uber/kraken/lib/dockerregistry/transfer","Elapsed":0.082}
+{"Time":"2026-12-07T04:30:51.290101869Z","Action":"start","Package":"github.com/uber/kraken/lib/hashring"}
+{"Time":"2026-12-07T04:30:51.303666161Z","Action":"output","Package":"github.com/uber/kraken/lib/hashring","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:51.303828513Z","Action":"output","Package":"github.com/uber/kraken/lib/hashring","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:51.303985084Z","Action":"output","Package":"github.com/uber/kraken/lib/hashring","Output":"ok  \tgithub.com/uber/kraken/lib/hashring\t0.014s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:51.304048852Z","Action":"pass","Package":"github.com/uber/kraken/lib/hashring","Elapsed":0.014}
+{"Time":"2026-12-07T04:30:51.378758674Z","Action":"start","Package":"github.com/uber/kraken/lib/healthcheck"}
+{"Time":"2026-12-07T04:30:51.396095171Z","Action":"output","Package":"github.com/uber/kraken/lib/healthcheck","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:51.396200073Z","Action":"output","Package":"github.com/uber/kraken/lib/healthcheck","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:51.397656809Z","Action":"output","Package":"github.com/uber/kraken/lib/healthcheck","Output":"ok  \tgithub.com/uber/kraken/lib/healthcheck\t0.019s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:51.39773299Z","Action":"pass","Package":"github.com/uber/kraken/lib/healthcheck","Elapsed":0.019}
+{"Time":"2026-12-07T04:30:52.214476248Z","Action":"start","Package":"github.com/uber/kraken/lib/hostlist"}
+{"Time":"2026-12-07T04:30:52.258025755Z","Action":"output","Package":"github.com/uber/kraken/lib/hostlist","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:52.258230865Z","Action":"output","Package":"github.com/uber/kraken/lib/hostlist","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:52.259547046Z","Action":"output","Package":"github.com/uber/kraken/lib/hostlist","Output":"ok  \tgithub.com/uber/kraken/lib/hostlist\t0.045s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:52.259629393Z","Action":"pass","Package":"github.com/uber/kraken/lib/hostlist","Elapsed":0.045}
+{"Time":"2026-12-07T04:30:52.262488767Z","Action":"start","Package":"github.com/uber/kraken/lib/hrw"}
+{"Time":"2026-12-07T04:30:52.279766612Z","Action":"output","Package":"github.com/uber/kraken/lib/hrw","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:52.280487977Z","Action":"output","Package":"github.com/uber/kraken/lib/hrw","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:52.281489119Z","Action":"output","Package":"github.com/uber/kraken/lib/hrw","Output":"ok  \tgithub.com/uber/kraken/lib/hrw\t0.019s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:52.281587781Z","Action":"pass","Package":"github.com/uber/kraken/lib/hrw","Elapsed":0.019}
+{"Time":"2026-12-07T04:30:53.164480928Z","Action":"start","Package":"github.com/uber/kraken/lib/metainfogen"}
+{"Time":"2026-12-07T04:30:53.182323269Z","Action":"output","Package":"github.com/uber/kraken/lib/metainfogen","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:53.182495735Z","Action":"output","Package":"github.com/uber/kraken/lib/metainfogen","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:53.183705841Z","Action":"output","Package":"github.com/uber/kraken/lib/metainfogen","Output":"ok  \tgithub.com/uber/kraken/lib/metainfogen\t0.019s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:53.183835068Z","Action":"pass","Package":"github.com/uber/kraken/lib/metainfogen","Elapsed":0.019}
+{"Time":"2026-12-07T04:30:53.410152173Z","Action":"start","Package":"github.com/uber/kraken/lib/middleware"}
+{"Time":"2026-12-07T04:30:53.465416059Z","Action":"output","Package":"github.com/uber/kraken/lib/middleware","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:53.465582828Z","Action":"output","Package":"github.com/uber/kraken/lib/middleware","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:53.466879022Z","Action":"output","Package":"github.com/uber/kraken/lib/middleware","Output":"ok  \tgithub.com/uber/kraken/lib/middleware\t0.057s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:53.466977322Z","Action":"pass","Package":"github.com/uber/kraken/lib/middleware","Elapsed":0.057}
+{"Time":"2026-12-07T04:30:54.013538262Z","Action":"start","Package":"github.com/uber/kraken/lib/observability"}
+{"Time":"2026-12-07T04:30:54.023837593Z","Action":"output","Package":"github.com/uber/kraken/lib/observability","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:54.024049483Z","Action":"output","Package":"github.com/uber/kraken/lib/observability","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:54.025193541Z","Action":"output","Package":"github.com/uber/kraken/lib/observability","Output":"ok  \tgithub.com/uber/kraken/lib/observability\t0.012s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:54.025340445Z","Action":"pass","Package":"github.com/uber/kraken/lib/observability","Elapsed":0.012}
+{"Time":"2026-12-07T04:30:54.494241627Z","Action":"start","Package":"github.com/uber/kraken/lib/persistedretry"}
+{"Time":"2026-12-07T04:30:54.509519897Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:54.509861126Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:54.511192621Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry","Output":"ok  \tgithub.com/uber/kraken/lib/persistedretry\t0.017s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:54.511308875Z","Action":"pass","Package":"github.com/uber/kraken/lib/persistedretry","Elapsed":0.017}
+{"Time":"2026-12-07T04:30:56.929501426Z","Action":"start","Package":"github.com/uber/kraken/lib/persistedretry/tagreplication"}
+{"Time":"2026-12-07T04:30:56.970348573Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/tagreplication","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:56.971009904Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/tagreplication","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:56.971340032Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/tagreplication","Output":"ok  \tgithub.com/uber/kraken/lib/persistedretry/tagreplication\t0.042s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:56.971383986Z","Action":"pass","Package":"github.com/uber/kraken/lib/persistedretry/tagreplication","Elapsed":0.042}
+{"Time":"2026-12-07T04:30:57.707344546Z","Action":"start","Package":"github.com/uber/kraken/lib/persistedretry/writeback"}
+{"Time":"2026-12-07T04:30:57.726647778Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/writeback","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:57.726857077Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/writeback","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:57.727273397Z","Action":"output","Package":"github.com/uber/kraken/lib/persistedretry/writeback","Output":"ok  \tgithub.com/uber/kraken/lib/persistedretry/writeback\t0.020s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:57.727349658Z","Action":"pass","Package":"github.com/uber/kraken/lib/persistedretry/writeback","Elapsed":0.02}
+{"Time":"2026-12-07T04:30:58.093582717Z","Action":"start","Package":"github.com/uber/kraken/lib/store"}
+{"Time":"2026-12-07T04:30:58.112922765Z","Action":"output","Package":"github.com/uber/kraken/lib/store","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:58.113107007Z","Action":"output","Package":"github.com/uber/kraken/lib/store","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:58.113282082Z","Action":"output","Package":"github.com/uber/kraken/lib/store","Output":"ok  \tgithub.com/uber/kraken/lib/store\t0.020s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:58.113359353Z","Action":"pass","Package":"github.com/uber/kraken/lib/store","Elapsed":0.02}
+{"Time":"2026-12-07T04:30:58.74257914Z","Action":"start","Package":"github.com/uber/kraken/lib/store/base"}
+{"Time":"2026-12-07T04:30:58.766459054Z","Action":"output","Package":"github.com/uber/kraken/lib/store/base","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:58.766662398Z","Action":"output","Package":"github.com/uber/kraken/lib/store/base","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:58.767709988Z","Action":"output","Package":"github.com/uber/kraken/lib/store/base","Output":"ok  \tgithub.com/uber/kraken/lib/store/base\t0.025s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:58.767814649Z","Action":"pass","Package":"github.com/uber/kraken/lib/store/base","Elapsed":0.025}
+{"Time":"2026-12-07T04:30:59.075722554Z","Action":"start","Package":"github.com/uber/kraken/lib/store/disk"}
+{"Time":"2026-12-07T04:30:59.092373901Z","Action":"output","Package":"github.com/uber/kraken/lib/store/disk","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:59.093467435Z","Action":"output","Package":"github.com/uber/kraken/lib/store/disk","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:59.093635188Z","Action":"output","Package":"github.com/uber/kraken/lib/store/disk","Output":"ok  \tgithub.com/uber/kraken/lib/store/disk\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:59.093666043Z","Action":"pass","Package":"github.com/uber/kraken/lib/store/disk","Elapsed":0.018}
+{"Time":"2026-12-07T04:30:59.726413891Z","Action":"start","Package":"github.com/uber/kraken/lib/store/memory"}
+{"Time":"2026-12-07T04:30:59.759686754Z","Action":"output","Package":"github.com/uber/kraken/lib/store/memory","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:59.759826192Z","Action":"output","Package":"github.com/uber/kraken/lib/store/memory","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:59.761472452Z","Action":"output","Package":"github.com/uber/kraken/lib/store/memory","Output":"ok  \tgithub.com/uber/kraken/lib/store/memory\t0.035s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:59.76159087Z","Action":"pass","Package":"github.com/uber/kraken/lib/store/memory","Elapsed":0.035}
+{"Time":"2026-12-07T04:30:59.880340728Z","Action":"start","Package":"github.com/uber/kraken/lib/store/metadata"}
+{"Time":"2026-12-07T04:30:59.896888966Z","Action":"output","Package":"github.com/uber/kraken/lib/store/metadata","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:30:59.897096222Z","Action":"output","Package":"github.com/uber/kraken/lib/store/metadata","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:30:59.89802486Z","Action":"output","Package":"github.com/uber/kraken/lib/store/metadata","Output":"ok  \tgithub.com/uber/kraken/lib/store/metadata\t0.017s [no tests to run]\n"}
+{"Time":"2026-12-07T04:30:59.898092349Z","Action":"pass","Package":"github.com/uber/kraken/lib/store/metadata","Elapsed":0.018}
+{"Time":"2026-12-07T04:31:00.818232511Z","Action":"start","Package":"github.com/uber/kraken/lib/store/tiered"}
+{"Time":"2026-12-07T04:31:00.822205032Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/networkevent"}
+{"Time":"2026-12-07T04:31:00.859102153Z","Action":"output","Package":"github.com/uber/kraken/lib/store/tiered","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:00.859297284Z","Action":"output","Package":"github.com/uber/kraken/lib/store/tiered","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:00.85948002Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/networkevent","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:00.859530772Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/networkevent","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:00.859927564Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/networkevent","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/networkevent\t0.038s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:00.859983036Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/networkevent","Elapsed":0.038}
+{"Time":"2026-12-07T04:31:00.860686825Z","Action":"output","Package":"github.com/uber/kraken/lib/store/tiered","Output":"ok  \tgithub.com/uber/kraken/lib/store/tiered\t0.042s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:00.86077876Z","Action":"pass","Package":"github.com/uber/kraken/lib/store/tiered","Elapsed":0.043}
+{"Time":"2026-12-07T04:31:02.461116649Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler"}
+{"Time":"2026-12-07T04:31:02.488473343Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:02.488663681Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:02.488986099Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler\t0.028s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:02.489049535Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler","Elapsed":0.028}
+{"Time":"2026-12-07T04:31:02.495251283Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcequeue"}
+{"Time":"2026-12-07T04:31:02.513911471Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcequeue","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:02.514080551Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcequeue","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:02.515264915Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcequeue","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/announcequeue\t0.020s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:02.515383642Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcequeue","Elapsed":0.02}
+{"Time":"2026-12-07T04:31:02.872512637Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcer"}
+{"Time":"2026-12-07T04:31:02.891132142Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcer","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:02.891377201Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcer","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:02.892634712Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcer","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/announcer\t0.020s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:02.89271394Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/announcer","Elapsed":0.02}
+{"Time":"2026-12-07T04:31:03.75671899Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/conn"}
+{"Time":"2026-12-07T04:31:03.773376001Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/conn","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:03.77355608Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/conn","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:03.774897268Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/conn","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/conn\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:03.775003916Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/conn","Elapsed":0.018}
+{"Time":"2026-12-07T04:31:04.200990335Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/connstate"}
+{"Time":"2026-12-07T04:31:04.220186525Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/connstate","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:04.220353949Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/connstate","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:04.221860314Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/connstate","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/connstate\t0.021s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:04.221972825Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/connstate","Elapsed":0.021}
+{"Time":"2026-12-07T04:31:05.296188354Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch"}
+{"Time":"2026-12-07T04:31:05.360047085Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:05.360211692Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:05.362320928Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/dispatch\t0.066s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:05.36306178Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch","Elapsed":0.067}
+{"Time":"2026-12-07T04:31:05.368257897Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest"}
+{"Time":"2026-12-07T04:31:05.380717464Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:05.381198461Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:05.381291884Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:05.381323198Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/scheduler/dispatch/piecerequest","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:05.383435892Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/scheduler/torrentlog"}
+{"Time":"2026-12-07T04:31:05.383469564Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/scheduler/torrentlog","Output":"?   \tgithub.com/uber/kraken/lib/torrent/scheduler/torrentlog\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:05.383486355Z","Action":"skip","Package":"github.com/uber/kraken/lib/torrent/scheduler/torrentlog","Elapsed":0}
+{"Time":"2026-12-07T04:31:05.92184088Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/storage"}
+{"Time":"2026-12-07T04:31:05.934506734Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:05.934650886Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:05.934751889Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/storage\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:05.934780306Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/storage","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:06.458015428Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/storage/agentstorage"}
+{"Time":"2026-12-07T04:31:06.477622666Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/agentstorage","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:06.477812453Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/agentstorage","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:06.47797593Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/agentstorage","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/storage/agentstorage\t0.020s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:06.478009553Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/storage/agentstorage","Elapsed":0.02}
+{"Time":"2026-12-07T04:31:06.965973983Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/storage/originstorage"}
+{"Time":"2026-12-07T04:31:06.991928221Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/originstorage","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:06.992163353Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/originstorage","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:06.993908928Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/originstorage","Output":"ok  \tgithub.com/uber/kraken/lib/torrent/storage/originstorage\t0.028s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:06.994035676Z","Action":"pass","Package":"github.com/uber/kraken/lib/torrent/storage/originstorage","Elapsed":0.028}
+{"Time":"2026-12-07T04:31:06.998124439Z","Action":"start","Package":"github.com/uber/kraken/lib/torrent/storage/piecereader"}
+{"Time":"2026-12-07T04:31:06.998266454Z","Action":"output","Package":"github.com/uber/kraken/lib/torrent/storage/piecereader","Output":"?   \tgithub.com/uber/kraken/lib/torrent/storage/piecereader\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:06.998374831Z","Action":"skip","Package":"github.com/uber/kraken/lib/torrent/storage/piecereader","Elapsed":0}
+{"Time":"2026-12-07T04:31:06.998434303Z","Action":"start","Package":"github.com/uber/kraken/lib/upstream"}
+{"Time":"2026-12-07T04:31:06.998464218Z","Action":"output","Package":"github.com/uber/kraken/lib/upstream","Output":"?   \tgithub.com/uber/kraken/lib/upstream\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:06.998490425Z","Action":"skip","Package":"github.com/uber/kraken/lib/upstream","Elapsed":0}
+{"Time":"2026-12-07T04:31:08.99604782Z","Action":"start","Package":"github.com/uber/kraken/localdb"}
+{"Time":"2026-12-07T04:31:09.008630605Z","Action":"output","Package":"github.com/uber/kraken/localdb","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:09.00908506Z","Action":"output","Package":"github.com/uber/kraken/localdb","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:09.00925184Z","Action":"output","Package":"github.com/uber/kraken/localdb","Output":"ok  \tgithub.com/uber/kraken/localdb\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:09.009343683Z","Action":"pass","Package":"github.com/uber/kraken/localdb","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:09.013415754Z","Action":"start","Package":"github.com/uber/kraken/localdb/migrations"}
+{"Time":"2026-12-07T04:31:09.013479644Z","Action":"output","Package":"github.com/uber/kraken/localdb/migrations","Output":"?   \tgithub.com/uber/kraken/localdb/migrations\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013500795Z","Action":"skip","Package":"github.com/uber/kraken/localdb/migrations","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013558212Z","Action":"start","Package":"github.com/uber/kraken/metrics"}
+{"Time":"2026-12-07T04:31:09.013574272Z","Action":"output","Package":"github.com/uber/kraken/metrics","Output":"?   \tgithub.com/uber/kraken/metrics\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013604614Z","Action":"skip","Package":"github.com/uber/kraken/metrics","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013626224Z","Action":"start","Package":"github.com/uber/kraken/mocks/agent/agentclient"}
+{"Time":"2026-12-07T04:31:09.013640655Z","Action":"output","Package":"github.com/uber/kraken/mocks/agent/agentclient","Output":"?   \tgithub.com/uber/kraken/mocks/agent/agentclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.01365804Z","Action":"skip","Package":"github.com/uber/kraken/mocks/agent/agentclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.01368659Z","Action":"start","Package":"github.com/uber/kraken/mocks/build-index/tagclient"}
+{"Time":"2026-12-07T04:31:09.013701026Z","Action":"output","Package":"github.com/uber/kraken/mocks/build-index/tagclient","Output":"?   \tgithub.com/uber/kraken/mocks/build-index/tagclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013715524Z","Action":"skip","Package":"github.com/uber/kraken/mocks/build-index/tagclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013768384Z","Action":"start","Package":"github.com/uber/kraken/mocks/build-index/tagstore"}
+{"Time":"2026-12-07T04:31:09.01378472Z","Action":"output","Package":"github.com/uber/kraken/mocks/build-index/tagstore","Output":"?   \tgithub.com/uber/kraken/mocks/build-index/tagstore\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013799214Z","Action":"skip","Package":"github.com/uber/kraken/mocks/build-index/tagstore","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013820044Z","Action":"start","Package":"github.com/uber/kraken/mocks/build-index/tagtype"}
+{"Time":"2026-12-07T04:31:09.013836589Z","Action":"output","Package":"github.com/uber/kraken/mocks/build-index/tagtype","Output":"?   \tgithub.com/uber/kraken/mocks/build-index/tagtype\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013851087Z","Action":"skip","Package":"github.com/uber/kraken/mocks/build-index/tagtype","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.01387369Z","Action":"start","Package":"github.com/uber/kraken/mocks/io"}
+{"Time":"2026-12-07T04:31:09.013888449Z","Action":"output","Package":"github.com/uber/kraken/mocks/io","Output":"?   \tgithub.com/uber/kraken/mocks/io\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013902723Z","Action":"skip","Package":"github.com/uber/kraken/mocks/io","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013925559Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/backend"}
+{"Time":"2026-12-07T04:31:09.013962071Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/backend","Output":"?   \tgithub.com/uber/kraken/mocks/lib/backend\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.013976017Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/backend","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.013995263Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/backend/gcsbackend"}
+{"Time":"2026-12-07T04:31:09.014019286Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/backend/gcsbackend","Output":"?   \tgithub.com/uber/kraken/mocks/lib/backend/gcsbackend\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014040411Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/backend/gcsbackend","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014075262Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/backend/hdfsbackend/webhdfs"}
+{"Time":"2026-12-07T04:31:09.014090203Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/backend/hdfsbackend/webhdfs","Output":"?   \tgithub.com/uber/kraken/mocks/lib/backend/hdfsbackend/webhdfs\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014108693Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/backend/hdfsbackend/webhdfs","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014137782Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/backend/s3backend"}
+{"Time":"2026-12-07T04:31:09.014155491Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/backend/s3backend","Output":"?   \tgithub.com/uber/kraken/mocks/lib/backend/s3backend\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.01416908Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/backend/s3backend","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014209507Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/containerruntime"}
+{"Time":"2026-12-07T04:31:09.014224026Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/containerruntime","Output":"?   \tgithub.com/uber/kraken/mocks/lib/containerruntime\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014241174Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/containerruntime","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014268253Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/containerruntime/containerd"}
+{"Time":"2026-12-07T04:31:09.014283569Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/containerruntime/containerd","Output":"?   \tgithub.com/uber/kraken/mocks/lib/containerruntime/containerd\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014298198Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/containerruntime/containerd","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.01433994Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/containerruntime/dockerdaemon"}
+{"Time":"2026-12-07T04:31:09.01436821Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/containerruntime/dockerdaemon","Output":"?   \tgithub.com/uber/kraken/mocks/lib/containerruntime/dockerdaemon\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014386983Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/containerruntime/dockerdaemon","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014410853Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/dockerregistry/transfer"}
+{"Time":"2026-12-07T04:31:09.014425459Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/dockerregistry/transfer","Output":"?   \tgithub.com/uber/kraken/mocks/lib/dockerregistry/transfer\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014440362Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/dockerregistry/transfer","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014461508Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/hashring"}
+{"Time":"2026-12-07T04:31:09.014476297Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/hashring","Output":"?   \tgithub.com/uber/kraken/mocks/lib/hashring\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.01449064Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/hashring","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014510915Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/healthcheck"}
+{"Time":"2026-12-07T04:31:09.014525154Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/healthcheck","Output":"?   \tgithub.com/uber/kraken/mocks/lib/healthcheck\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014539773Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/healthcheck","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014558707Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/hostlist"}
+{"Time":"2026-12-07T04:31:09.014573675Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/hostlist","Output":"?   \tgithub.com/uber/kraken/mocks/lib/hostlist\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014587787Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/hostlist","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014607714Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/persistedretry"}
+{"Time":"2026-12-07T04:31:09.014622356Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/persistedretry","Output":"?   \tgithub.com/uber/kraken/mocks/lib/persistedretry\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014636274Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/persistedretry","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014656437Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/persistedretry/tagreplication"}
+{"Time":"2026-12-07T04:31:09.014671062Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/persistedretry/tagreplication","Output":"?   \tgithub.com/uber/kraken/mocks/lib/persistedretry/tagreplication\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014684864Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/persistedretry/tagreplication","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014704482Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/store"}
+{"Time":"2026-12-07T04:31:09.014720282Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/store","Output":"?   \tgithub.com/uber/kraken/mocks/lib/store\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014734888Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/store","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014754022Z","Action":"start","Package":"github.com/uber/kraken/mocks/lib/torrent/scheduler"}
+{"Time":"2026-12-07T04:31:09.014768772Z","Action":"output","Package":"github.com/uber/kraken/mocks/lib/torrent/scheduler","Output":"?   \tgithub.com/uber/kraken/mocks/lib/torrent/scheduler\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.0148034Z","Action":"skip","Package":"github.com/uber/kraken/mocks/lib/torrent/scheduler","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014825843Z","Action":"start","Package":"github.com/uber/kraken/mocks/origin/blobclient"}
+{"Time":"2026-12-07T04:31:09.014845667Z","Action":"output","Package":"github.com/uber/kraken/mocks/origin/blobclient","Output":"?   \tgithub.com/uber/kraken/mocks/origin/blobclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014863173Z","Action":"skip","Package":"github.com/uber/kraken/mocks/origin/blobclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.014886937Z","Action":"start","Package":"github.com/uber/kraken/mocks/tracker/announceclient"}
+{"Time":"2026-12-07T04:31:09.014918104Z","Action":"output","Package":"github.com/uber/kraken/mocks/tracker/announceclient","Output":"?   \tgithub.com/uber/kraken/mocks/tracker/announceclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014933238Z","Action":"skip","Package":"github.com/uber/kraken/mocks/tracker/announceclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.0149666Z","Action":"start","Package":"github.com/uber/kraken/mocks/tracker/metainfoclient"}
+{"Time":"2026-12-07T04:31:09.014982588Z","Action":"output","Package":"github.com/uber/kraken/mocks/tracker/metainfoclient","Output":"?   \tgithub.com/uber/kraken/mocks/tracker/metainfoclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.014996932Z","Action":"skip","Package":"github.com/uber/kraken/mocks/tracker/metainfoclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.015016862Z","Action":"start","Package":"github.com/uber/kraken/mocks/tracker/originstore"}
+{"Time":"2026-12-07T04:31:09.015032348Z","Action":"output","Package":"github.com/uber/kraken/mocks/tracker/originstore","Output":"?   \tgithub.com/uber/kraken/mocks/tracker/originstore\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.015046873Z","Action":"skip","Package":"github.com/uber/kraken/mocks/tracker/originstore","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.015066171Z","Action":"start","Package":"github.com/uber/kraken/mocks/tracker/peerstore"}
+{"Time":"2026-12-07T04:31:09.015082298Z","Action":"output","Package":"github.com/uber/kraken/mocks/tracker/peerstore","Output":"?   \tgithub.com/uber/kraken/mocks/tracker/peerstore\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.0150964Z","Action":"skip","Package":"github.com/uber/kraken/mocks/tracker/peerstore","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.015116995Z","Action":"start","Package":"github.com/uber/kraken/mocks/utils/dedup"}
+{"Time":"2026-12-07T04:31:09.015132511Z","Action":"output","Package":"github.com/uber/kraken/mocks/utils/dedup","Output":"?   \tgithub.com/uber/kraken/mocks/utils/dedup\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.015146079Z","Action":"skip","Package":"github.com/uber/kraken/mocks/utils/dedup","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.015166266Z","Action":"start","Package":"github.com/uber/kraken/mocks/utils/httputil"}
+{"Time":"2026-12-07T04:31:09.015181905Z","Action":"output","Package":"github.com/uber/kraken/mocks/utils/httputil","Output":"?   \tgithub.com/uber/kraken/mocks/utils/httputil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.015208044Z","Action":"skip","Package":"github.com/uber/kraken/mocks/utils/httputil","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.015228528Z","Action":"start","Package":"github.com/uber/kraken/nginx"}
+{"Time":"2026-12-07T04:31:09.058217215Z","Action":"output","Package":"github.com/uber/kraken/nginx","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:09.058428406Z","Action":"output","Package":"github.com/uber/kraken/nginx","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:09.058588223Z","Action":"output","Package":"github.com/uber/kraken/nginx","Output":"ok  \tgithub.com/uber/kraken/nginx\t0.043s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:09.058623783Z","Action":"pass","Package":"github.com/uber/kraken/nginx","Elapsed":0.043}
+{"Time":"2026-12-07T04:31:09.062355968Z","Action":"start","Package":"github.com/uber/kraken/nginx/config"}
+{"Time":"2026-12-07T04:31:09.062440877Z","Action":"output","Package":"github.com/uber/kraken/nginx/config","Output":"?   \tgithub.com/uber/kraken/nginx/config\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.062530467Z","Action":"skip","Package":"github.com/uber/kraken/nginx/config","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.062587534Z","Action":"start","Package":"github.com/uber/kraken/origin"}
+{"Time":"2026-12-07T04:31:09.062620894Z","Action":"output","Package":"github.com/uber/kraken/origin","Output":"?   \tgithub.com/uber/kraken/origin\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:09.062651175Z","Action":"skip","Package":"github.com/uber/kraken/origin","Elapsed":0}
+{"Time":"2026-12-07T04:31:09.622321484Z","Action":"start","Package":"github.com/uber/kraken/origin/blobclient"}
+{"Time":"2026-12-07T04:31:09.665405498Z","Action":"output","Package":"github.com/uber/kraken/origin/blobclient","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:09.66558336Z","Action":"output","Package":"github.com/uber/kraken/origin/blobclient","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:09.665750668Z","Action":"output","Package":"github.com/uber/kraken/origin/blobclient","Output":"ok  \tgithub.com/uber/kraken/origin/blobclient\t0.043s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:09.665802031Z","Action":"pass","Package":"github.com/uber/kraken/origin/blobclient","Elapsed":0.043}
+{"Time":"2026-12-07T04:31:12.161191119Z","Action":"start","Package":"github.com/uber/kraken/origin/blobserver"}
+{"Time":"2026-12-07T04:31:12.181226546Z","Action":"output","Package":"github.com/uber/kraken/origin/blobserver","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:12.183848326Z","Action":"output","Package":"github.com/uber/kraken/origin/blobserver","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:12.184844782Z","Action":"output","Package":"github.com/uber/kraken/origin/blobserver","Output":"ok  \tgithub.com/uber/kraken/origin/blobserver\t0.024s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:12.184906092Z","Action":"pass","Package":"github.com/uber/kraken/origin/blobserver","Elapsed":0.024}
+{"Time":"2026-12-07T04:31:12.189612115Z","Action":"start","Package":"github.com/uber/kraken/origin/cmd"}
+{"Time":"2026-12-07T04:31:12.189654573Z","Action":"output","Package":"github.com/uber/kraken/origin/cmd","Output":"?   \tgithub.com/uber/kraken/origin/cmd\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.189690836Z","Action":"skip","Package":"github.com/uber/kraken/origin/cmd","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.189765879Z","Action":"start","Package":"github.com/uber/kraken/proxy"}
+{"Time":"2026-12-07T04:31:12.189804854Z","Action":"output","Package":"github.com/uber/kraken/proxy","Output":"?   \tgithub.com/uber/kraken/proxy\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.189824539Z","Action":"skip","Package":"github.com/uber/kraken/proxy","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.189845646Z","Action":"start","Package":"github.com/uber/kraken/proxy/cmd"}
+{"Time":"2026-12-07T04:31:12.18986234Z","Action":"output","Package":"github.com/uber/kraken/proxy/cmd","Output":"?   \tgithub.com/uber/kraken/proxy/cmd\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.18987677Z","Action":"skip","Package":"github.com/uber/kraken/proxy/cmd","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.189910893Z","Action":"start","Package":"github.com/uber/kraken/proxy/proxyserver"}
+{"Time":"2026-12-07T04:31:12.256298854Z","Action":"output","Package":"github.com/uber/kraken/proxy/proxyserver","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:12.256474581Z","Action":"output","Package":"github.com/uber/kraken/proxy/proxyserver","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:12.258462934Z","Action":"output","Package":"github.com/uber/kraken/proxy/proxyserver","Output":"ok  \tgithub.com/uber/kraken/proxy/proxyserver\t0.068s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:12.258600986Z","Action":"pass","Package":"github.com/uber/kraken/proxy/proxyserver","Elapsed":0.069}
+{"Time":"2026-12-07T04:31:12.263581424Z","Action":"start","Package":"github.com/uber/kraken/proxy/registryoverride"}
+{"Time":"2026-12-07T04:31:12.263688937Z","Action":"output","Package":"github.com/uber/kraken/proxy/registryoverride","Output":"?   \tgithub.com/uber/kraken/proxy/registryoverride\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.263737974Z","Action":"skip","Package":"github.com/uber/kraken/proxy/registryoverride","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.263786132Z","Action":"start","Package":"github.com/uber/kraken/tools/bin/puller"}
+{"Time":"2026-12-07T04:31:12.263823753Z","Action":"output","Package":"github.com/uber/kraken/tools/bin/puller","Output":"?   \tgithub.com/uber/kraken/tools/bin/puller\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.263847116Z","Action":"skip","Package":"github.com/uber/kraken/tools/bin/puller","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.263879958Z","Action":"start","Package":"github.com/uber/kraken/tools/bin/reload"}
+{"Time":"2026-12-07T04:31:12.263904787Z","Action":"output","Package":"github.com/uber/kraken/tools/bin/reload","Output":"?   \tgithub.com/uber/kraken/tools/bin/reload\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.263925982Z","Action":"skip","Package":"github.com/uber/kraken/tools/bin/reload","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.263962659Z","Action":"start","Package":"github.com/uber/kraken/tools/bin/testfs"}
+{"Time":"2026-12-07T04:31:12.264016303Z","Action":"output","Package":"github.com/uber/kraken/tools/bin/testfs","Output":"?   \tgithub.com/uber/kraken/tools/bin/testfs\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264039561Z","Action":"skip","Package":"github.com/uber/kraken/tools/bin/testfs","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264076108Z","Action":"start","Package":"github.com/uber/kraken/tools/bin/visualization"}
+{"Time":"2026-12-07T04:31:12.264125851Z","Action":"output","Package":"github.com/uber/kraken/tools/bin/visualization","Output":"?   \tgithub.com/uber/kraken/tools/bin/visualization\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264178832Z","Action":"skip","Package":"github.com/uber/kraken/tools/bin/visualization","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264213236Z","Action":"start","Package":"github.com/uber/kraken/tools/lib"}
+{"Time":"2026-12-07T04:31:12.264236998Z","Action":"output","Package":"github.com/uber/kraken/tools/lib","Output":"?   \tgithub.com/uber/kraken/tools/lib\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264263345Z","Action":"skip","Package":"github.com/uber/kraken/tools/lib","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264294249Z","Action":"start","Package":"github.com/uber/kraken/tools/lib/image"}
+{"Time":"2026-12-07T04:31:12.264313672Z","Action":"output","Package":"github.com/uber/kraken/tools/lib/image","Output":"?   \tgithub.com/uber/kraken/tools/lib/image\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264352998Z","Action":"skip","Package":"github.com/uber/kraken/tools/lib/image","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264395811Z","Action":"start","Package":"github.com/uber/kraken/tracker"}
+{"Time":"2026-12-07T04:31:12.264432422Z","Action":"output","Package":"github.com/uber/kraken/tracker","Output":"?   \tgithub.com/uber/kraken/tracker\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264459939Z","Action":"skip","Package":"github.com/uber/kraken/tracker","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264500996Z","Action":"start","Package":"github.com/uber/kraken/tracker/announceclient"}
+{"Time":"2026-12-07T04:31:12.264530177Z","Action":"output","Package":"github.com/uber/kraken/tracker/announceclient","Output":"?   \tgithub.com/uber/kraken/tracker/announceclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264550698Z","Action":"skip","Package":"github.com/uber/kraken/tracker/announceclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264575722Z","Action":"start","Package":"github.com/uber/kraken/tracker/cmd"}
+{"Time":"2026-12-07T04:31:12.264594583Z","Action":"output","Package":"github.com/uber/kraken/tracker/cmd","Output":"?   \tgithub.com/uber/kraken/tracker/cmd\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264611358Z","Action":"skip","Package":"github.com/uber/kraken/tracker/cmd","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.264645448Z","Action":"start","Package":"github.com/uber/kraken/tracker/metainfoclient"}
+{"Time":"2026-12-07T04:31:12.264673512Z","Action":"output","Package":"github.com/uber/kraken/tracker/metainfoclient","Output":"?   \tgithub.com/uber/kraken/tracker/metainfoclient\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:12.264690398Z","Action":"skip","Package":"github.com/uber/kraken/tracker/metainfoclient","Elapsed":0}
+{"Time":"2026-12-07T04:31:12.45745244Z","Action":"start","Package":"github.com/uber/kraken/tracker/originstore"}
+{"Time":"2026-12-07T04:31:12.481010113Z","Action":"output","Package":"github.com/uber/kraken/tracker/originstore","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:12.482071232Z","Action":"output","Package":"github.com/uber/kraken/tracker/originstore","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:12.484852007Z","Action":"output","Package":"github.com/uber/kraken/tracker/originstore","Output":"ok  \tgithub.com/uber/kraken/tracker/originstore\t0.027s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:12.484917213Z","Action":"pass","Package":"github.com/uber/kraken/tracker/originstore","Elapsed":0.027}
+{"Time":"2026-12-07T04:31:13.165656228Z","Action":"start","Package":"github.com/uber/kraken/tracker/peerhandoutpolicy"}
+{"Time":"2026-12-07T04:31:13.179281565Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerhandoutpolicy","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:13.179534628Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerhandoutpolicy","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:13.180470528Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerhandoutpolicy","Output":"ok  \tgithub.com/uber/kraken/tracker/peerhandoutpolicy\t0.015s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:13.180586942Z","Action":"pass","Package":"github.com/uber/kraken/tracker/peerhandoutpolicy","Elapsed":0.015}
+{"Time":"2026-12-07T04:31:13.597541635Z","Action":"start","Package":"github.com/uber/kraken/tracker/peerstore"}
+{"Time":"2026-12-07T04:31:13.609437936Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerstore","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:13.609599421Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerstore","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:13.610354003Z","Action":"output","Package":"github.com/uber/kraken/tracker/peerstore","Output":"ok  \tgithub.com/uber/kraken/tracker/peerstore\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:13.610475024Z","Action":"pass","Package":"github.com/uber/kraken/tracker/peerstore","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:14.403947579Z","Action":"start","Package":"github.com/uber/kraken/tracker/trackerserver"}
+{"Time":"2026-12-07T04:31:14.458606194Z","Action":"output","Package":"github.com/uber/kraken/tracker/trackerserver","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:14.458756216Z","Action":"output","Package":"github.com/uber/kraken/tracker/trackerserver","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:14.460053122Z","Action":"output","Package":"github.com/uber/kraken/tracker/trackerserver","Output":"ok  \tgithub.com/uber/kraken/tracker/trackerserver\t0.056s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:14.460172985Z","Action":"pass","Package":"github.com/uber/kraken/tracker/trackerserver","Elapsed":0.056}
+{"Time":"2026-12-07T04:31:14.49323797Z","Action":"start","Package":"github.com/uber/kraken/utils/bandwidth"}
+{"Time":"2026-12-07T04:31:14.514891936Z","Action":"output","Package":"github.com/uber/kraken/utils/bandwidth","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:14.515019362Z","Action":"output","Package":"github.com/uber/kraken/utils/bandwidth","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:14.553302655Z","Action":"output","Package":"github.com/uber/kraken/utils/bandwidth","Output":"ok  \tgithub.com/uber/kraken/utils/bandwidth\t0.060s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:14.553530965Z","Action":"pass","Package":"github.com/uber/kraken/utils/bandwidth","Elapsed":0.06}
+{"Time":"2026-12-07T04:31:14.556423647Z","Action":"start","Package":"github.com/uber/kraken/utils/bitsetutil"}
+{"Time":"2026-12-07T04:31:14.556485489Z","Action":"output","Package":"github.com/uber/kraken/utils/bitsetutil","Output":"?   \tgithub.com/uber/kraken/utils/bitsetutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:14.556518651Z","Action":"skip","Package":"github.com/uber/kraken/utils/bitsetutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:15.358792234Z","Action":"start","Package":"github.com/uber/kraken/utils/cache"}
+{"Time":"2026-12-07T04:31:15.37060813Z","Action":"output","Package":"github.com/uber/kraken/utils/cache","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:15.370714203Z","Action":"output","Package":"github.com/uber/kraken/utils/cache","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:15.372135238Z","Action":"output","Package":"github.com/uber/kraken/utils/cache","Output":"ok  \tgithub.com/uber/kraken/utils/cache\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:15.372187526Z","Action":"pass","Package":"github.com/uber/kraken/utils/cache","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:15.47039976Z","Action":"start","Package":"github.com/uber/kraken/utils/closers"}
+{"Time":"2026-12-07T04:31:15.488088543Z","Action":"output","Package":"github.com/uber/kraken/utils/closers","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:15.488191921Z","Action":"output","Package":"github.com/uber/kraken/utils/closers","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:15.488286541Z","Action":"output","Package":"github.com/uber/kraken/utils/closers","Output":"ok  \tgithub.com/uber/kraken/utils/closers\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:15.48830873Z","Action":"pass","Package":"github.com/uber/kraken/utils/closers","Elapsed":0.018}
+{"Time":"2026-12-07T04:31:16.304687924Z","Action":"start","Package":"github.com/uber/kraken/utils/configutil"}
+{"Time":"2026-12-07T04:31:16.316348838Z","Action":"start","Package":"github.com/uber/kraken/utils/dedup"}
+{"Time":"2026-12-07T04:31:16.319881115Z","Action":"output","Package":"github.com/uber/kraken/utils/configutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:16.320009189Z","Action":"output","Package":"github.com/uber/kraken/utils/configutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:16.321803744Z","Action":"output","Package":"github.com/uber/kraken/utils/configutil","Output":"ok  \tgithub.com/uber/kraken/utils/configutil\t0.017s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:16.321888392Z","Action":"pass","Package":"github.com/uber/kraken/utils/configutil","Elapsed":0.017}
+{"Time":"2026-12-07T04:31:16.335137169Z","Action":"output","Package":"github.com/uber/kraken/utils/dedup","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:16.335225089Z","Action":"output","Package":"github.com/uber/kraken/utils/dedup","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:16.33716744Z","Action":"output","Package":"github.com/uber/kraken/utils/dedup","Output":"ok  \tgithub.com/uber/kraken/utils/dedup\t0.021s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:16.337292777Z","Action":"pass","Package":"github.com/uber/kraken/utils/dedup","Elapsed":0.021}
+{"Time":"2026-12-07T04:31:17.159049319Z","Action":"start","Package":"github.com/uber/kraken/utils/diskspaceutil"}
+{"Time":"2026-12-07T04:31:17.172461214Z","Action":"output","Package":"github.com/uber/kraken/utils/diskspaceutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:17.172561661Z","Action":"output","Package":"github.com/uber/kraken/utils/diskspaceutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:17.172650582Z","Action":"output","Package":"github.com/uber/kraken/utils/diskspaceutil","Output":"ok  \tgithub.com/uber/kraken/utils/diskspaceutil\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:17.17269864Z","Action":"pass","Package":"github.com/uber/kraken/utils/diskspaceutil","Elapsed":0.014}
+{"Time":"2026-12-07T04:31:17.211985802Z","Action":"start","Package":"github.com/uber/kraken/utils/dockerutil"}
+{"Time":"2026-12-07T04:31:17.256774595Z","Action":"output","Package":"github.com/uber/kraken/utils/dockerutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:17.257221339Z","Action":"output","Package":"github.com/uber/kraken/utils/dockerutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:17.257506993Z","Action":"output","Package":"github.com/uber/kraken/utils/dockerutil","Output":"ok  \tgithub.com/uber/kraken/utils/dockerutil\t0.045s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:17.257615328Z","Action":"pass","Package":"github.com/uber/kraken/utils/dockerutil","Elapsed":0.046}
+{"Time":"2026-12-07T04:31:18.021770623Z","Action":"start","Package":"github.com/uber/kraken/utils/errutil"}
+{"Time":"2026-12-07T04:31:18.056916908Z","Action":"output","Package":"github.com/uber/kraken/utils/errutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:18.057071353Z","Action":"output","Package":"github.com/uber/kraken/utils/errutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:18.058058001Z","Action":"output","Package":"github.com/uber/kraken/utils/errutil","Output":"ok  \tgithub.com/uber/kraken/utils/errutil\t0.036s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:18.058116782Z","Action":"pass","Package":"github.com/uber/kraken/utils/errutil","Elapsed":0.036}
+{"Time":"2026-12-07T04:31:18.061072729Z","Action":"start","Package":"github.com/uber/kraken/utils/flagutil"}
+{"Time":"2026-12-07T04:31:18.061134989Z","Action":"output","Package":"github.com/uber/kraken/utils/flagutil","Output":"?   \tgithub.com/uber/kraken/utils/flagutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:18.061157413Z","Action":"skip","Package":"github.com/uber/kraken/utils/flagutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:18.06118548Z","Action":"start","Package":"github.com/uber/kraken/utils/handler"}
+{"Time":"2026-12-07T04:31:18.061215614Z","Action":"output","Package":"github.com/uber/kraken/utils/handler","Output":"?   \tgithub.com/uber/kraken/utils/handler\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:18.06127026Z","Action":"skip","Package":"github.com/uber/kraken/utils/handler","Elapsed":0}
+{"Time":"2026-12-07T04:31:18.064980293Z","Action":"start","Package":"github.com/uber/kraken/utils/heap"}
+{"Time":"2026-12-07T04:31:18.081411284Z","Action":"output","Package":"github.com/uber/kraken/utils/heap","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:18.08163635Z","Action":"output","Package":"github.com/uber/kraken/utils/heap","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:18.082686882Z","Action":"output","Package":"github.com/uber/kraken/utils/heap","Output":"ok  \tgithub.com/uber/kraken/utils/heap\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:18.082776029Z","Action":"pass","Package":"github.com/uber/kraken/utils/heap","Elapsed":0.018}
+{"Time":"2026-12-07T04:31:19.254818144Z","Action":"start","Package":"github.com/uber/kraken/utils/httputil"}
+{"Time":"2026-12-07T04:31:19.271925748Z","Action":"output","Package":"github.com/uber/kraken/utils/httputil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:19.27254211Z","Action":"output","Package":"github.com/uber/kraken/utils/httputil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:19.272654564Z","Action":"output","Package":"github.com/uber/kraken/utils/httputil","Output":"ok  \tgithub.com/uber/kraken/utils/httputil\t0.018s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:19.272712797Z","Action":"pass","Package":"github.com/uber/kraken/utils/httputil","Elapsed":0.018}
+{"Time":"2026-12-07T04:31:19.276303131Z","Action":"start","Package":"github.com/uber/kraken/utils/listener"}
+{"Time":"2026-12-07T04:31:19.276429107Z","Action":"output","Package":"github.com/uber/kraken/utils/listener","Output":"?   \tgithub.com/uber/kraken/utils/listener\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:19.276473942Z","Action":"skip","Package":"github.com/uber/kraken/utils/listener","Elapsed":0}
+{"Time":"2026-12-07T04:31:19.276511593Z","Action":"start","Package":"github.com/uber/kraken/utils/lockermap"}
+{"Time":"2026-12-07T04:31:19.291889923Z","Action":"output","Package":"github.com/uber/kraken/utils/lockermap","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:19.292053268Z","Action":"output","Package":"github.com/uber/kraken/utils/lockermap","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:19.292160913Z","Action":"output","Package":"github.com/uber/kraken/utils/lockermap","Output":"ok  \tgithub.com/uber/kraken/utils/lockermap\t0.016s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:19.292182674Z","Action":"pass","Package":"github.com/uber/kraken/utils/lockermap","Elapsed":0.016}
+{"Time":"2026-12-07T04:31:19.294275596Z","Action":"start","Package":"github.com/uber/kraken/utils/log"}
+{"Time":"2026-12-07T04:31:19.294334592Z","Action":"output","Package":"github.com/uber/kraken/utils/log","Output":"?   \tgithub.com/uber/kraken/utils/log\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:19.294366437Z","Action":"skip","Package":"github.com/uber/kraken/utils/log","Elapsed":0}
+{"Time":"2026-12-07T04:31:19.636672635Z","Action":"start","Package":"github.com/uber/kraken/utils/memsize"}
+{"Time":"2026-12-07T04:31:19.650813347Z","Action":"output","Package":"github.com/uber/kraken/utils/memsize","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:19.650984109Z","Action":"output","Package":"github.com/uber/kraken/utils/memsize","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:19.653238082Z","Action":"output","Package":"github.com/uber/kraken/utils/memsize","Output":"ok  \tgithub.com/uber/kraken/utils/memsize\t0.016s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:19.65330405Z","Action":"pass","Package":"github.com/uber/kraken/utils/memsize","Elapsed":0.017}
+{"Time":"2026-12-07T04:31:20.153167227Z","Action":"start","Package":"github.com/uber/kraken/utils/mockutil"}
+{"Time":"2026-12-07T04:31:20.165439269Z","Action":"output","Package":"github.com/uber/kraken/utils/mockutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:20.166260638Z","Action":"output","Package":"github.com/uber/kraken/utils/mockutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:20.166407524Z","Action":"output","Package":"github.com/uber/kraken/utils/mockutil","Output":"ok  \tgithub.com/uber/kraken/utils/mockutil\t0.013s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:20.166461794Z","Action":"pass","Package":"github.com/uber/kraken/utils/mockutil","Elapsed":0.013}
+{"Time":"2026-12-07T04:31:20.168459661Z","Action":"start","Package":"github.com/uber/kraken/utils/netutil"}
+{"Time":"2026-12-07T04:31:20.168500568Z","Action":"output","Package":"github.com/uber/kraken/utils/netutil","Output":"?   \tgithub.com/uber/kraken/utils/netutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:20.168517878Z","Action":"skip","Package":"github.com/uber/kraken/utils/netutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:20.168545322Z","Action":"start","Package":"github.com/uber/kraken/utils/osutil"}
+{"Time":"2026-12-07T04:31:20.168560377Z","Action":"output","Package":"github.com/uber/kraken/utils/osutil","Output":"?   \tgithub.com/uber/kraken/utils/osutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:20.168575031Z","Action":"skip","Package":"github.com/uber/kraken/utils/osutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:20.168621836Z","Action":"start","Package":"github.com/uber/kraken/utils/randutil"}
+{"Time":"2026-12-07T04:31:20.16865192Z","Action":"output","Package":"github.com/uber/kraken/utils/randutil","Output":"?   \tgithub.com/uber/kraken/utils/randutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:20.168667156Z","Action":"skip","Package":"github.com/uber/kraken/utils/randutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:20.467498163Z","Action":"start","Package":"github.com/uber/kraken/utils/rwutil"}
+{"Time":"2026-12-07T04:31:20.482256591Z","Action":"output","Package":"github.com/uber/kraken/utils/rwutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:20.482546279Z","Action":"output","Package":"github.com/uber/kraken/utils/rwutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:20.484019327Z","Action":"output","Package":"github.com/uber/kraken/utils/rwutil","Output":"ok  \tgithub.com/uber/kraken/utils/rwutil\t0.016s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:20.484127886Z","Action":"pass","Package":"github.com/uber/kraken/utils/rwutil","Elapsed":0.017}
+{"Time":"2026-12-07T04:31:20.487599864Z","Action":"start","Package":"github.com/uber/kraken/utils/stringset"}
+{"Time":"2026-12-07T04:31:20.487691502Z","Action":"output","Package":"github.com/uber/kraken/utils/stringset","Output":"?   \tgithub.com/uber/kraken/utils/stringset\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:20.487733523Z","Action":"skip","Package":"github.com/uber/kraken/utils/stringset","Elapsed":0}
+{"Time":"2026-12-07T04:31:21.024439753Z","Action":"start","Package":"github.com/uber/kraken/utils/syncutil"}
+{"Time":"2026-12-07T04:31:21.060010929Z","Action":"output","Package":"github.com/uber/kraken/utils/syncutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:21.06017048Z","Action":"output","Package":"github.com/uber/kraken/utils/syncutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:21.060978947Z","Action":"output","Package":"github.com/uber/kraken/utils/syncutil","Output":"ok  \tgithub.com/uber/kraken/utils/syncutil\t0.036s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:21.061055761Z","Action":"pass","Package":"github.com/uber/kraken/utils/syncutil","Elapsed":0.037}
+{"Time":"2026-12-07T04:31:21.064688614Z","Action":"start","Package":"github.com/uber/kraken/utils/testutil"}
+{"Time":"2026-12-07T04:31:21.064786369Z","Action":"output","Package":"github.com/uber/kraken/utils/testutil","Output":"?   \tgithub.com/uber/kraken/utils/testutil\t[no test files]\n"}
+{"Time":"2026-12-07T04:31:21.064845273Z","Action":"skip","Package":"github.com/uber/kraken/utils/testutil","Elapsed":0}
+{"Time":"2026-12-07T04:31:21.265628384Z","Action":"start","Package":"github.com/uber/kraken/utils/timeutil"}
+{"Time":"2026-12-07T04:31:21.276890718Z","Action":"output","Package":"github.com/uber/kraken/utils/timeutil","Output":"testing: warning: no tests to run\n"}
+{"Time":"2026-12-07T04:31:21.277062074Z","Action":"output","Package":"github.com/uber/kraken/utils/timeutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-07T04:31:21.277790074Z","Action":"output","Package":"github.com/uber/kraken/utils/timeutil","Output":"ok  \tgithub.com/uber/kraken/utils/timeutil\t0.012s [no tests to run]\n"}
+{"Time":"2026-12-07T04:31:21.277851267Z","Action":"pass","Package":"github.com/uber/kraken/utils/timeutil","Elapsed":0.012}

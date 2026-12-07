@@ -1,0 +1,111 @@
+{
+ "schema": "bp-recipe-1",
+ "kind": "go",
+ "repo": "uber/kraken",
+ "ref_range": {
+  "from": "v0.1.37"
+ },
+ "image": {
+  "toolbox": "go@1"
+ },
+ "install": [
+  "go mod download",
+  "go build ./...",
+  "go test -count=1 -run '^$' ./..."
+ ],
+ "build": [
+  "go build ./..."
+ ],
+ "test": {
+  "all": "mkdir -p .bp-results && go test -count=1 -json ./... > .bp-results/go-test.json",
+  "single": "mkdir -p .bp-results && go test -count=1 -json -run {tests} ./... > .bp-results/go-test.json",
+  "report": {
+   "format": "go-test-json",
+   "paths": [
+    ".bp-results/go-test.json"
+   ]
+  }
+ },
+ "env": {
+  "GOTOOLCHAIN": "local",
+  "GOFLAGS": "-mod=mod",
+  "GOCACHE": "/work/.bp-cache/go-build",
+  "GOMODCACHE": "/work/.bp-cache/mod",
+  "CGO_ENABLED": "1",
+  "GOPROXY": "https://proxy.golang.org",
+  "GOSUMDB": "sum.golang.org",
+  "CGO_CFLAGS": "-O2 -g -D_LARGEFILE64_SOURCE"
+ },
+ "limits": {
+  "cpus": 2,
+  "mem_mb": 4096,
+  "pids": 4096,
+  "scratch_mb": 8192,
+  "setup_minutes": 30,
+  "suite_minutes": 30
+ },
+ "provenance": {
+  "rung": "slot-default",
+  "hosts": [
+   "proxy.golang.org",
+   "storage.googleapis.com",
+   "sum.golang.org"
+  ],
+  "accepted_on": [
+   "amd64"
+  ],
+  "accepted": {
+   "offline_rerun": true,
+   "tests_found": 1589,
+   "runs_agree": true,
+   "flaky": [
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/2a/2a5abc0e59f7b011b7d62c9e73cb13b477844d99112e7777ed2eb333f38a713c/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/42/42bebabc2932a5314d4c12267b50b69a9f2d0b1ff9369b60472a76f1bf30884e/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/5d/5d300e34f4539fc9b84b1df9472d775dbb6023f16937df896b6db309df9540c8/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/blobs/sha256/ea/ea7426234ad12b21c116306bd226958e1faf7b7b6ee6b329a24e3cc5147dfe95/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/2a5abc0e59f7b011b7d62c9e73cb13b477844d99112e7777ed2eb333f38a713c/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_layers/sha256/ea7426234ad12b21c116306bd226958e1faf7b7b6ee6b329a24e3cc5147dfe95/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/14074eaf7e2b6b1dab7b17028f7070cc5cb020afa3d84c5ee5d20d39c8215dc4/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_manifests/revisions/sha256/165215d0406969952164b5f7bb66c95e533c78c27df8aa240f2f816ee0d08b97/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/5c98a863-35de-42bf-b020-805cb854a036/startedat",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_/docker/registry/v2/repositories/alpine/_uploads/c6513fee-0034-4449-84e3-a49a7bfb23ae/startedat",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_localstore/_uploads/5c98a863-35de-42bf-b020-805cb854a036/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverGetContent/GetContent_localstore/_uploads/c6513fee-0034-4449-84e3-a49a7bfb23ae/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverList/List_localstore/_uploads/038c0ec3-1615-41b1-a82e-cb226c409045/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverList/List_localstore/_uploads/1254aca5-d689-443b-9b26-ce8fd0cb7969/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/7d/7d6665206abc424ab77dba02887f67601f1d0d711679a2b7e8a0c61d6e146359/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/blobs/sha256/ca/caa59f3128bfa4194dfad92b2d9f3ccc73bb27c386e9a393acf773cf9226bfd2/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/7d6665206abc424ab77dba02887f67601f1d0d711679a2b7e8a0c61d6e146359/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_layers/sha256/caa59f3128bfa4194dfad92b2d9f3ccc73bb27c386e9a393acf773cf9226bfd2/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-179382727736558886/startedat",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/alpine/_uploads/upload-3741502881588076844/startedat",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-179382727736558886/_manifests/revisions/sha256/877c3a9f77c590c0b666ac3f33a74a1375f2284e7f88a34cd4ed48ba84aa3c5d/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-179382727736558886/_manifests/tags/tag-179382727736558886/current/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-179382727736558886/_manifests/tags/tag-179382727736558886/index/sha256/877c3a9f77c590c0b666ac3f33a74a1375f2284e7f88a34cd4ed48ba84aa3c5d/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3741502881588076844/_manifests/revisions/sha256/72179084ed92edd0b6a09e4338d0ed62c7a88955d77c097a8277ba7101863b14/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3741502881588076844/_manifests/tags/tag-3741502881588076844/current/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_/docker/registry/v2/repositories/repo-3741502881588076844/_manifests/tags/tag-3741502881588076844/index/sha256/72179084ed92edd0b6a09e4338d0ed62c7a88955d77c097a8277ba7101863b14/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_localstore/_uploads/8484f182-34f9-47d1-8ee6-96d35c04b6a5/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverPutContent/PutContent_localstore/_uploads/9e36837d-7773-4c22-8fef-5d2a4f83e32b/hashstates/sha256/1928129",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/5a/5ae05ad50cebc3007d4e11158abf656cb1474d06766504cc81dffe1162a6a2ca/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/6f/6faab741e8eb0ec5bc12311c7175de171447cad48d88e1bdcd44c9b60a35171c/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/9e/9ebe93a22fd9b37f76acb3c4b1ce8b47b1f3a3097cdb6af99b32e9f6dc2283aa/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/blobs/sha256/e3/e32d23bf1bde8a922926091b098acc2c9edca378faaa519b66469fb71ceaadca/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/dba00254-7f17-498c-a9b2-b385748f3ddd/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverReader/GetReader_/docker/registry/v2/repositories/alpine/_uploads/dd14d429-b04e-4380-b8f2-0537d6b95686/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/56/56f77ae2d8a42856467c90e5530be1daf9a000e58b7b74ba2da0d0b1684fbc75/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/blobs/sha256/7d/7d4b128d6313cc298dc5b4d8497f97421963009cbfc64a2f0178dff4eeab72b4/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/a24c0119-b89e-428f-abcd-0b7167c3c12c/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/alpine/_uploads/ce622dbd-dad0-49bc-99d0-5b86a61debd2/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/bqyh/_manifests/tags/szNP/current/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverStat/GetStat_/docker/registry/v2/repositories/mm4b/_manifests/tags/tjnm/current/link",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/70/70a216a99e1da4da48e49f46f608747195f41c9e3d237156f3fc4c0ed0f65ef5/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/blobs/sha256/7e/7ee5a18f6b8d3e11d8d4357bf8ea9aeef31ebe8628350db24c2676a322e3e938/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/28af417b-6e0b-43d4-8540-4d372cacf9ed/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/3fe0e7d3-23d5-40b2-9fbb-60eee5262f5d/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/4f4e3e79-5fdb-49cb-b2d5-ff7607c092b9/data",
+    "github.com/uber/kraken/lib/dockerregistry::TestStorageDriverWriter/GetWriter_/docker/registry/v2/repositories/alpine/_uploads/6fafb750-d6d3-4fbf-86b7-61a0fb404808/data"
+   ]
+  }
+ }
+}

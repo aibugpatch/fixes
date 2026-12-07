@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "kind": "bp-box-arrival-seal",
+ "job": "live-go-46bd8121",
+ "step": "before-v2-2",
+ "result_path": "out/before-v2-2/result.json",
+ "result_sha256": "c72f30839bec23e2820a1ac3aff4e2349ed5083c15682bf7f673d257c1e4dca6",
+ "hash_prev": "dbe7d0110f9c786b77a702f21cb5f1dc690d0781a6ce4dd71f24cce439cdf124",
+ "box_host_key_sha256": "SHA256:DvfNSm7uV0l/tm8794FyxCw0gIh85jxC4fNtrOWr0s4",
+ "signed_by": "small-server",
+ "signed_at": "2026-12-07T04:27:59.566Z",
+ "alg": "ed25519",
+ "key_fingerprint": "53597026ecb8b71e22ad70ea6b5085a4779cb5085301cc9a51c655e15ac1e0df",
+ "sig_b64": "a6mrfL9ed6GJeQczSuB5BmHrEptUaBt5Qpcb+DjHXemObVstVlqPbu+m3vZ/ZIK5++NYL5uBg/493zFwb3ASAQ=="
+}

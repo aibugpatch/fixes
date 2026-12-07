@@ -1,0 +1,77 @@
+diff --git a/lib/backend/testfs/server.go b/lib/backend/testfs/server.go
+index 5495bb6..494eaaf 100644
+--- a/lib/backend/testfs/server.go
++++ b/lib/backend/testfs/server.go
+@@ -79,7 +79,11 @@ func (s *Server) statHandler(w http.ResponseWriter, r *http.Request) error {
+ 
+ 	name := r.URL.Path[len("/files/"):]
+ 
+-	info, err := os.Stat(s.path(name))
++	p, err := s.path(name)
++	if err != nil {
++		return err
++	}
++	info, err := os.Stat(p)
+ 	if err != nil {
+ 		if os.IsNotExist(err) {
+ 			return handler.ErrorStatus(http.StatusNotFound)
+@@ -97,7 +101,11 @@ func (s *Server) downloadHandler(w http.ResponseWriter, r *http.Request) error {
+ 
+ 	name := r.URL.Path[len("/files/"):]
+ 
+-	f, err := os.Open(s.path(name))
++	p, err := s.path(name)
++	if err != nil {
++		return err
++	}
++	f, err := os.Open(p)
+ 	if err != nil {
+ 		if os.IsNotExist(err) {
+ 			return handler.ErrorStatus(http.StatusNotFound)
+@@ -116,7 +124,10 @@ func (s *Server) uploadHandler(w http.ResponseWriter, r *http.Request) error {
+ 
+ 	name := r.URL.Path[len("/files/"):]
+ 
+-	p := s.path(name)
++	p, err := s.path(name)
++	if err != nil {
++		return err
++	}
+ 	if err := os.MkdirAll(filepath.Dir(p), 0775); err != nil {
+ 		return handler.Errorf("mkdir: %s", err)
+ 	}
+@@ -135,10 +146,13 @@ func (s *Server) listHandler(w http.ResponseWriter, r *http.Request) error {
+ 	s.RLock()
+ 	defer s.RUnlock()
+ 
+-	prefix := s.path(r.URL.Path[len("/list/"):])
++	prefix, err := s.path(r.URL.Path[len("/list/"):])
++	if err != nil {
++		return err
++	}
+ 
+ 	var paths []string
+-	err := filepath.Walk(prefix, func(path string, info os.FileInfo, err error) error {
++	err = filepath.Walk(prefix, func(path string, info os.FileInfo, err error) error {
+ 		if err != nil {
+ 			return err
+ 		}
+@@ -165,9 +179,15 @@ func (s *Server) listHandler(w http.ResponseWriter, r *http.Request) error {
+ 	return nil
+ }
+ 
+-// path normalizes some file or directory entry into a path.
+-func (s *Server) path(entry string) string {
++// path normalizes some file or directory entry into a path. It fails with a
++// 404 if the resulting path does not resolve to s.dir or a path inside it.
++func (s *Server) path(entry string) (string, error) {
+ 	// Allows listing tags by repo.
+ 	entry = strings.ReplaceAll(entry, ":", "/")
+-	return filepath.Join(s.dir, entry)
++	p := filepath.Join(s.dir, entry)
++	rel, err := filepath.Rel(filepath.Clean(s.dir), p)
++	if err != nil || rel == ".." || strings.HasPrefix(rel, ".."+string(filepath.Separator)) {
++		return "", handler.ErrorStatus(http.StatusNotFound)
++	}
++	return p, nil
+ }
